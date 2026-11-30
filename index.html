@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+[00:19, 12/1/2026] KIM: <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
@@ -6,6 +6,22 @@
   <title>KIM.WALLET - Kelola Finansial HKD</title>
 
   <!-- PWA & Konfigurasi Safari iOS -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="KIM.WALLET" />
+  <meta name="application-name" content="KIM.WALLET" />
+  <meta name="theme-color" content="#4F46E5" />
+
+  <!-- Logo Ikon Vektor KIM -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%…
+[00:39, 12/1/2026] KIM: <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>KIM.WALLET - Kelola Finansial HKD</title>
+
+  <!-- PWA iOS Safari -->
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="KIM.WALLET" />
@@ -60,7 +76,7 @@
       margin: 0;
       padding: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
     }
 
     body {
@@ -78,137 +94,6 @@
       display: flex;
       flex-direction: column;
       gap: 16px;
-    }
-
-    /* Overlay PIN Responsif */
-    #pinLockOverlay {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      z-index: 99999;
-      background: var(--bg);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      user-select: none;
-      -webkit-user-select: none;
-    }
-
-    .pin-box {
-      width: 100%;
-      max-width: 320px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-    }
-
-    .pin-logo {
-      width: 70px;
-      height: 70px;
-      border-radius: 22px;
-      background: linear-gradient(135deg, var(--primary), #3730A3);
-      color: #FFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 900;
-      font-size: 22px;
-      margin-bottom: 16px;
-      box-shadow: 0 10px 25px -4px rgba(99, 102, 241, 0.45);
-    }
-
-    .pin-title {
-      font-size: 22px;
-      font-weight: 900;
-      color: var(--text-main);
-      margin-bottom: 6px;
-    }
-
-    .pin-subtitle {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--text-sub);
-      margin-bottom: 24px;
-      min-height: 20px;
-    }
-
-    .pin-dots {
-      display: flex;
-      gap: 18px;
-      margin-bottom: 30px;
-    }
-
-    .pin-dot {
-      width: 16px;
-      height: 16px;
-      border-radius: 50%;
-      border: 2px solid var(--text-sub);
-      background: transparent;
-      transition: all 0.15s ease;
-    }
-
-    .pin-dot.filled {
-      background: var(--primary);
-      border-color: var(--primary);
-      transform: scale(1.2);
-    }
-
-    .pin-dot.error {
-      background: var(--danger);
-      border-color: var(--danger);
-    }
-
-    .pin-keypad {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-      width: 100%;
-      margin-bottom: 18px;
-    }
-
-    .key-btn {
-      width: 72px;
-      height: 72px;
-      border-radius: 50%;
-      border: 1px solid var(--card-border);
-      background: var(--card-bg);
-      color: var(--text-main);
-      font-size: 24px;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto;
-      cursor: pointer;
-      box-shadow: var(--shadow);
-      outline: none;
-      -webkit-appearance: none;
-    }
-
-    .key-btn:active {
-      background: var(--primary-light);
-      transform: scale(0.92);
-    }
-
-    .key-btn.action-btn {
-      font-size: 18px;
-      color: var(--text-muted);
-    }
-
-    .reset-pin-btn {
-      background: none;
-      border: none;
-      color: var(--primary);
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-      padding: 8px 14px;
-      border-radius: 8px;
     }
 
     /* Header */
@@ -250,7 +135,7 @@
       cursor: pointer;
     }
 
-    /* Cards */
+    /* Kartu */
     .card {
       background: var(--card-bg);
       border-radius: var(--radius-lg);
@@ -259,7 +144,7 @@
       box-shadow: var(--shadow);
     }
 
-    /* Hero Card */
+    /* Kartu Saldo */
     .hero-card {
       background: linear-gradient(135deg, #4F46E5 0%, #3730A3 100%);
       border-radius: var(--radius-lg);
@@ -355,7 +240,7 @@
     .val-inc { color: #86EFAC; }
     .val-exp { color: #FDA4AF; }
 
-    /* Budget */
+    /* Limit Anggaran */
     .section-header {
       display: flex;
       justify-content: space-between;
@@ -419,7 +304,7 @@
       display: flex;
     }
 
-    /* Segmented Control */
+    /* Pilihan Jenis Transaksi */
     .seg-control {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -448,7 +333,7 @@
       border-color: var(--success);
     }
 
-    /* Inputs */
+    /* Form Input */
     .form-group {
       display: flex;
       flex-direction: column;
@@ -479,15 +364,13 @@
       box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35);
     }
 
-    /* Filter */
+    /* Filter & Riwayat Catatan */
     .filter-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 8px;
       margin-top: 8px;
     }
-
-    /* Daftar Catatan */
     .tx-item {
       background: var(--card-bg);
       border-radius: var(--radius-md);
@@ -561,39 +444,6 @@
 </head>
 <body>
 
-  <!-- Layar Kunci PIN Interaktif -->
-  <div id="pinLockOverlay">
-    <div class="pin-box">
-      <div class="pin-logo">KW</div>
-      <h2 id="pinPromptTitle" class="pin-title">Masukkan PIN</h2>
-      <p id="pinPromptSubtitle" class="pin-subtitle">Buka kunci dompet KIM.WALLET</p>
-
-      <div class="pin-dots">
-        <span class="pin-dot" id="dot0"></span>
-        <span class="pin-dot" id="dot1"></span>
-        <span class="pin-dot" id="dot2"></span>
-        <span class="pin-dot" id="dot3"></span>
-      </div>
-
-      <div class="pin-keypad">
-        <button type="button" class="key-btn" data-key="1">1</button>
-        <button type="button" class="key-btn" data-key="2">2</button>
-        <button type="button" class="key-btn" data-key="3">3</button>
-        <button type="button" class="key-btn" data-key="4">4</button>
-        <button type="button" class="key-btn" data-key="5">5</button>
-        <button type="button" class="key-btn" data-key="6">6</button>
-        <button type="button" class="key-btn" data-key="7">7</button>
-        <button type="button" class="key-btn" data-key="8">8</button>
-        <button type="button" class="key-btn" data-key="9">9</button>
-        <button type="button" class="key-btn action-btn" data-key="clear">C</button>
-        <button type="button" class="key-btn" data-key="0">0</button>
-        <button type="button" class="key-btn action-btn" data-key="del">⌫</button>
-      </div>
-
-      <button type="button" class="reset-pin-btn" onclick="forceResetPin()">Lupa / Reset PIN?</button>
-    </div>
-  </div>
-
   <div class="app-container">
     
     <!-- Header -->
@@ -604,7 +454,6 @@
       </div>
       <div class="header-actions">
         <button onclick="toggleDarkMode()" id="themeToggleBtn" class="theme-btn">🌙</button>
-        <button onclick="lockAppAgain()" class="theme-btn" title="Kunci Aplikasi">🔒</button>
       </div>
     </header>
 
@@ -734,16 +583,12 @@
       <div id="txList"></div>
     </div>
 
-    <!-- Keamanan & Cadangan -->
+    <!-- Cadangan Data -->
     <div class="card">
-      <h2 class="section-title" style="font-size: 13px;">Keamanan & Cadangan</h2>
-      <p style="font-size: 11px; color: var(--text-sub); margin-top: 2px;">Kelola kode keamanan PIN dan file database.</p>
-      
-      <div style="margin-top: 10px;">
-        <button onclick="changePinPrompt()" class="btn-outline" style="width: 100%; margin-bottom: 8px;">🔑 Ganti PIN Keamanan</button>
-      </div>
+      <h2 class="section-title" style="font-size: 13px;">Cadangan & Pemulihan</h2>
+      <p style="font-size: 11px; color: var(--text-sub); margin-top: 2px;">Simpan salinan cadangan atau pulihkan data di HP baru.</p>
 
-      <div class="backup-grid" style="margin-top: 0;">
+      <div class="backup-grid">
         <button onclick="backupJSON()" class="btn-outline">💾 Cadangkan</button>
         <label class="btn-outline">
           📂 Pulihkan
@@ -755,156 +600,15 @@
   </div>
 
   <script>
+    // Bersihkan kunci PIN secara permanen
+    localStorage.removeItem('kim_wallet_pin');
+
     let currentType = 'expense';
     let editingTxId = null;
     let transactions = JSON.parse(localStorage.getItem('kim_wallet_tx')) || [];
     let monthlyBudget = parseFloat(localStorage.getItem('kim_wallet_budget')) || 8000;
     let isPrivacyMode = localStorage.getItem('kim_wallet_privacy') === 'true';
     let rawCurrentBalance = 0;
-
-    /* LOGIKA PIN & SENTUHAN (TOUCH OPTIMIZED) */
-    let currentPinInput = '';
-    let pinSetupTemp = '';
-    let pinState = 'CHECK'; // 'CHECK', 'CREATE', 'CONFIRM'
-
-    function initSecurity() {
-      const savedPin = localStorage.getItem('kim_wallet_pin');
-      const overlay = document.getElementById('pinLockOverlay');
-      currentPinInput = '';
-
-      if (!savedPin) {
-        pinState = 'CREATE';
-        document.getElementById('pinPromptTitle').innerText = 'Buat PIN Baru';
-        document.getElementById('pinPromptSubtitle').innerText = 'Tentukan 4 angka keamanan dompet Anda';
-      } else {
-        pinState = 'CHECK';
-        document.getElementById('pinPromptTitle').innerText = 'Masukkan PIN';
-        document.getElementById('pinPromptSubtitle').innerText = 'Buka kunci dompet KIM.WALLET';
-      }
-      overlay.style.display = 'flex';
-      updatePinDots();
-    }
-
-    function lockAppAgain() {
-      currentPinInput = '';
-      initSecurity();
-    }
-
-    function forceResetPin() {
-      if (confirm('Atur ulang PIN keamanan sekarang?')) {
-        localStorage.removeItem('kim_wallet_pin');
-        initSecurity();
-      }
-    }
-
-    function changePinPrompt() {
-      if (confirm('Apakah Anda ingin mengganti PIN keamanan?')) {
-        forceResetPin();
-      }
-    }
-
-    function updatePinDots(isError = false) {
-      for (let i = 0; i < 4; i++) {
-        const dot = document.getElementById(dot${i});
-        if (!dot) continue;
-        if (isError) {
-          dot.className = 'pin-dot error';
-        } else {
-          dot.className = (i < currentPinInput.length) ? 'pin-dot filled' : 'pin-dot';
-        }
-      }
-    }
-
-    function pressKey(key) {
-      if (key === 'clear') {
-        currentPinInput = '';
-        updatePinDots();
-        return;
-      }
-      if (key === 'del') {
-        if (currentPinInput.length > 0) {
-          currentPinInput = currentPinInput.slice(0, -1);
-          updatePinDots();
-        }
-        return;
-      }
-      if (currentPinInput.length < 4) {
-        currentPinInput += key;
-        updatePinDots();
-        if (currentPinInput.length === 4) {
-          setTimeout(handlePinComplete, 120);
-        }
-      }
-    }
-
-    function handlePinComplete() {
-      const savedPin = localStorage.getItem('kim_wallet_pin');
-
-      if (pinState === 'CHECK') {
-        if (currentPinInput === savedPin) {
-          document.getElementById('pinLockOverlay').style.display = 'none';
-          currentPinInput = '';
-          updatePinDots();
-        } else {
-          showPinError('PIN salah, silakan coba lagi');
-        }
-      } else if (pinState === 'CREATE') {
-        pinSetupTemp = currentPinInput;
-        currentPinInput = '';
-        pinState = 'CONFIRM';
-        document.getElementById('pinPromptTitle').innerText = 'Konfirmasi PIN';
-        document.getElementById('pinPromptSubtitle').innerText = 'Ketik 4 angka yang sama sekali lagi';
-        updatePinDots();
-      } else if (pinState === 'CONFIRM') {
-        if (currentPinInput === pinSetupTemp) {
-          localStorage.setItem('kim_wallet_pin', currentPinInput);
-          document.getElementById('pinLockOverlay').style.display = 'none';
-          currentPinInput = '';
-          pinSetupTemp = '';
-          pinState = 'CHECK';
-        } else {
-          pinState = 'CREATE';
-          pinSetupTemp = '';
-          showPinError('PIN konfirmasi beda. Ulangi dari awal.');
-          document.getElementById('pinPromptTitle').innerText = 'Buat PIN Baru';
-        }
-      }
-    }
-
-    function showPinError(msg) {
-      updatePinDots(true);
-      const sub = document.getElementById('pinPromptSubtitle');
-      sub.innerText = msg;
-      sub.style.color = 'var(--danger)';
-      setTimeout(() => {
-        currentPinInput = '';
-        sub.style.color = 'var(--text-sub)';
-        updatePinDots();
-      }, 700);
-    }
-
-    // Pasang listener sentuhan kuat (pointerdown) pada setiap tombol keypad
-    document.querySelectorAll('.key-btn').forEach(btn => {
-      btn.addEventListener('pointerdown', (e) => {
-        e.preventDefault();
-        const key = btn.getAttribute('data-key');
-        if (key) pressKey(key);
-      });
-    });
-
-    // Dukungan tombol keyboard fisik laptop
-    window.addEventListener('keydown', (e) => {
-      const overlay = document.getElementById('pinLockOverlay');
-      if (overlay.style.display !== 'none') {
-        if (e.key >= '0' && e.key <= '9') {
-          pressKey(e.key);
-        } else if (e.key === 'Backspace') {
-          pressKey('del');
-        } else if (e.key === 'Escape') {
-          pressKey('clear');
-        }
-      }
-    });
 
     /* SALIN SALDO */
     function copyBalance() {
@@ -1281,7 +985,6 @@
     }
 
     initTheme();
-    initSecurity();
     render();
   </script>
 </body>
