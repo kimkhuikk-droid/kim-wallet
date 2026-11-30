@@ -1,4 +1,21 @@
-<!DOCTYPE html>
+[00:39, 12/1/2026] KIM: <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>KIM.WALLET - Kelola Finansial HKD</title>
+
+  <!-- PWA iOS Safari -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="KIM.WALLET" />
+  <meta name="application-name" content="KIM.WALLET" />
+  <meta name="theme-color" content="#4F46E5" />
+
+  <!-- Logo Ikon Vektor KIM -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGra…
+[00:42, 12/1/2026] KIM: https://kimkhuikk-droid.github.io/kim-wallet/
+[01:13, 12/1/2026] KIM: <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
@@ -11,68 +28,85 @@
   <meta name="application-name" content="KIM.WALLET" />
   <meta name="theme-color" content="#4F46E5" />
 
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3…
+[01:23, 12/1/2026] KIM: <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>KIM.WALLET</title>
+
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="KIM.WALLET" />
+  <meta name="theme-color" content="#4F46E5" />
+
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236366F1'/%3E%3Cstop offset='100%25' stop-color='%233730A3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='128' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='central' fill='%23FFFFFF' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='900' font-size='150' letter-spacing='-4'%3EKIM%3C/text%3E%3Ctext x='50%25' y='74%25' text-anchor='middle' dominant-baseline='central' fill='%23A5B4FC' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='700' font-size='42' letter-spacing='10'%3EWALLET%3C/text%3E%3C/svg%3E" />
   <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236366F1'/%3E%3Cstop offset='100%25' stop-color='%233730A3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='128' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='central' fill='%23FFFFFF' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='900' font-size='150' letter-spacing='-4'%3EKIM%3C/text%3E%3Ctext x='50%25' y='74%25' text-anchor='middle' dominant-baseline='central' fill='%23A5B4FC' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='700' font-size='42' letter-spacing='10'%3EWALLET%3C/text%3E%3C/svg%3E" />
 
   <style>
     :root {
-      --bg: #F4F4F8;
+      --bg: #F4F6F9;
       --card-bg: #FFFFFF;
-      --card-border: #ECECF2;
+      --card-border: #E5E9F0;
       --text-main: #0F172A;
       --text-muted: #64748B;
       --text-sub: #94A3B8;
       --input-bg: #F8FAFC;
       --input-border: #E2E8F0;
-      --primary: #6366F1;
-      --primary-dark: #4F46E5;
+      --primary: #4F46E5;
+      --primary-hover: #4338CA;
       --primary-light: #EEF2FF;
       --success: #10B981;
       --success-light: #ECFDF5;
       --danger: #EF4444;
       --danger-light: #FEF2F2;
       --warning: #F59E0B;
-      --radius-lg: 24px;
-      --radius-md: 16px;
-      --radius-sm: 12px;
-      --shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
     }
 
     html.dark {
-      --bg: #0F172A;
-      --card-bg: #1E293B;
-      --card-border: #334155;
+      --bg: #0B0F19;
+      --card-bg: #151D2F;
+      --card-border: #222F46;
       --text-main: #F8FAFC;
       --text-muted: #94A3B8;
       --text-sub: #64748B;
-      --input-bg: #0F172A;
-      --input-border: #334155;
-      --primary-light: rgba(99, 102, 241, 0.15);
+      --input-bg: #0B0F19;
+      --input-border: #243047;
+      --primary-light: rgba(79, 70, 229, 0.2);
       --success-light: rgba(16, 185, 129, 0.15);
       --danger-light: rgba(239, 68, 68, 0.15);
-      --shadow: none;
+      --shadow-sm: none;
+      --shadow-md: none;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
       -webkit-tap-highlight-color: transparent;
     }
 
     body {
       background-color: var(--bg);
       color: var(--text-main);
-      padding: 16px 16px 90px 16px;
+      padding: env(safe-area-inset-top, 20px) 16px calc(env(safe-area-inset-bottom, 20px) + 90px) 16px;
       display: flex;
       justify-content: center;
       min-height: 100vh;
+      transition: background-color 0.2s ease;
     }
 
     .app-container {
       width: 100%;
-      max-width: 440px;
+      max-width: 420px;
       display: flex;
       flex-direction: column;
       gap: 16px;
@@ -82,336 +116,444 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 4px 4px 8px 4px;
+      padding: 6px 4px 2px 4px;
     }
     .brand-subtitle {
       font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
+      font-weight: 800;
       letter-spacing: 1px;
-      color: var(--text-sub);
+      text-transform: uppercase;
+      color: var(--primary);
     }
     .brand-title {
-      font-size: 24px;
+      font-size: 26px;
       font-weight: 900;
-      letter-spacing: -0.5px;
+      letter-spacing: -0.6px;
       color: var(--text-main);
     }
-    .theme-btn {
+    .theme-toggle-btn {
       width: 40px;
       height: 40px;
-      border-radius: var(--radius-sm);
+      border-radius: 50%;
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       color: var(--text-main);
-      font-size: 18px;
+      font-size: 17px;
       display: flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
-    }
-
-    .card {
-      background: var(--card-bg);
-      border-radius: var(--radius-lg);
-      border: 1px solid var(--card-border);
-      padding: 20px;
-      box-shadow: var(--shadow);
+      box-shadow: var(--shadow-sm);
     }
 
     .hero-card {
-      background: linear-gradient(135deg, #4F46E5 0%, #3730A3 100%);
-      border-radius: var(--radius-lg);
-      padding: 24px 20px;
+      background: linear-gradient(135deg, #4338CA 0%, #312E81 100%);
+      border-radius: var(--radius-xl);
+      padding: 22px;
       color: #FFFFFF;
-      box-shadow: 0 10px 25px -5px rgba(79, 70, 229, 0.4);
+      box-shadow: 0 16px 32px -8px rgba(67, 56, 202, 0.45);
+      position: relative;
+      overflow: hidden;
     }
-    .hero-top {
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      top: -30px;
+      right: -30px;
+      width: 130px;
+      height: 130px;
+      background: radial-gradient(circle, rgba(255,255,255,0.18) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+    .hero-top-row {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
-    .hero-badge-wrap {
+    .hero-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 5px 12px;
+      border-radius: 20px;
+    }
+    .hero-tools {
       display: flex;
       align-items: center;
       gap: 8px;
     }
-    .hero-badge {
-      font-size: 11px;
-      font-weight: 700;
-      background: rgba(255, 255, 255, 0.2);
-      padding: 4px 10px;
-      border-radius: 20px;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-    .hero-eye-btn {
+    .btn-circle-tool {
       background: rgba(255, 255, 255, 0.2);
       border: none;
       color: #FFFFFF;
-      width: 28px;
-      height: 28px;
+      width: 32px;
+      height: 32px;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      cursor: pointer;
       font-size: 14px;
+      cursor: pointer;
     }
-    .hero-currency {
-      font-size: 12px;
-      font-weight: 700;
-      color: rgba(255, 255, 255, 0.8);
-    }
-    .hero-balance-wrap {
+    .hero-balance-row {
       display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 20px;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 18px;
     }
     .hero-balance {
-      font-size: 32px;
+      font-size: 34px;
       font-weight: 900;
-      letter-spacing: -0.5px;
+      letter-spacing: -1px;
+      line-height: 1.1;
     }
-    .hero-copy-btn {
+    .btn-copy-chip {
       background: rgba(255, 255, 255, 0.2);
       border: none;
       color: #FFFFFF;
-      height: 28px;
-      padding: 0 10px;
-      border-radius: 14px;
+      padding: 6px 13px;
+      border-radius: 20px;
+      font-size: 11.5px;
+      font-weight: 700;
       display: inline-flex;
       align-items: center;
-      gap: 4px;
+      gap: 5px;
       cursor: pointer;
-      font-size: 11px;
-      font-weight: 700;
-      white-space: nowrap;
     }
-    .hero-copy-btn.copied {
+    .btn-copy-chip.copied {
       background: #10B981;
-      color: #FFFFFF;
     }
-    .hero-grid {
+    .hero-stats-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
-      padding-top: 16px;
-      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
     }
-    .hero-col span {
+    .stat-block span {
       display: block;
       font-size: 11px;
       color: rgba(255, 255, 255, 0.7);
       margin-bottom: 2px;
     }
-    .hero-col strong {
-      font-size: 15px;
+    .stat-block strong {
+      font-size: 16px;
       font-weight: 800;
     }
-    .val-inc { color: #86EFAC; }
-    .val-exp { color: #FDA4AF; }
+    .income-val { color: #86EFAC; }
+    .expense-val { color: #FDA4AF; }
 
-    .section-header {
+    .card {
+      background: var(--card-bg);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--card-border);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .card-title-row {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
-    .section-title {
-      font-size: 14px;
+    .card-title {
+      font-size: 15px;
       font-weight: 800;
       color: var(--text-main);
     }
-    .btn-pill {
+    .btn-action-text {
       background: var(--primary-light);
       color: var(--primary);
       border: none;
       padding: 6px 12px;
       border-radius: var(--radius-sm);
-      font-size: 11px;
-      font-weight: 700;
+      font-size: 11.5px;
+      font-weight: 800;
       cursor: pointer;
     }
-    .progress-bar-bg {
+
+    .progress-track {
       width: 100%;
-      height: 10px;
+      height: 9px;
       background: var(--input-border);
       border-radius: 20px;
       overflow: hidden;
-      margin-bottom: 8px;
+      margin: 10px 0 8px 0;
     }
-    .progress-bar-fill {
+    .progress-fill {
       height: 100%;
       background: var(--primary);
       border-radius: 20px;
-      transition: width 0.3s ease;
+      transition: width 0.4s ease;
     }
-    .budget-meta {
+    .budget-info-row {
       display: flex;
       justify-content: space-between;
-      font-size: 11px;
+      font-size: 11.5px;
       font-weight: 600;
       color: var(--text-muted);
     }
-    .warning-banner {
+    .alert-chip {
       margin-top: 12px;
-      padding: 10px 12px;
+      padding: 10px 14px;
       border-radius: var(--radius-sm);
-      font-size: 11px;
+      font-size: 11.5px;
       font-weight: 700;
       display: none;
       align-items: center;
-      gap: 6px;
+      gap: 8px;
     }
-    .warning-banner.alert-warning {
+    .alert-chip.warn {
       background: rgba(245, 158, 11, 0.15);
       color: var(--warning);
       display: flex;
     }
-    .warning-banner.alert-danger {
+    .alert-chip.danger {
       background: var(--danger-light);
       color: var(--danger);
       display: flex;
     }
 
-    .seg-control {
+    .category-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 4px;
+    }
+    .cat-bar-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .cat-bar-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .cat-bar-track {
+      width: 100%;
+      height: 6px;
+      background: var(--input-bg);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .cat-bar-fill {
+      height: 100%;
+      border-radius: 10px;
+    }
+
+    .type-switcher {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 8px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
-    .seg-btn {
+    .btn-type {
       padding: 12px;
       border-radius: var(--radius-md);
       font-size: 13px;
-      font-weight: 700;
+      font-weight: 800;
       border: 2px solid var(--card-border);
       background: var(--card-bg);
       color: var(--text-muted);
       cursor: pointer;
       text-align: center;
+      transition: all 0.2s;
     }
-    .seg-btn.active-exp {
+    .btn-type.active-expense {
       background: var(--danger-light);
       color: var(--danger);
       border-color: var(--danger);
     }
-    .seg-btn.active-inc {
+    .btn-type.active-income {
       background: var(--success-light);
       color: var(--success);
       border-color: var(--success);
     }
 
-    .form-group {
+    .form-inputs {
       display: flex;
       flex-direction: column;
       gap: 10px;
     }
-    .input-box {
+    .styled-input {
       width: 100%;
-      padding: 13px 14px;
+      padding: 13px 15px;
       border-radius: var(--radius-md);
       background: var(--input-bg);
       border: 1.5px solid var(--input-border);
       color: var(--text-main);
-      font-size: 14px;
+      font-size: 14.5px;
       font-weight: 600;
       outline: none;
     }
-    .btn-submit {
+    .styled-input:focus {
+      border-color: var(--primary);
+    }
+    .btn-save-tx {
       width: 100%;
       padding: 15px;
       border-radius: var(--radius-md);
       background: var(--primary);
       color: #FFFFFF;
-      font-size: 14px;
-      font-weight: 800;
+      font-size: 14.5px;
+      font-weight: 900;
       border: none;
       cursor: pointer;
       margin-top: 4px;
-      box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35);
+      box-shadow: 0 6px 18px -2px rgba(79, 70, 229, 0.4);
     }
-    .btn-submit:active {
+    .btn-save-tx:active {
       transform: scale(0.98);
-      background: var(--primary-dark);
     }
 
+    .filter-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
     .filter-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 8px;
-      margin-top: 8px;
     }
     .tx-item {
       background: var(--card-bg);
       border-radius: var(--radius-md);
       border: 1px solid var(--card-border);
-      padding: 14px;
+      padding: 13px 15px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       margin-bottom: 8px;
+      box-shadow: var(--shadow-sm);
     }
     .tx-left {
       display: flex;
       align-items: center;
       gap: 12px;
     }
-    .tx-icon {
-      width: 38px;
-      height: 38px;
+    .tx-badge-icon {
+      width: 40px;
+      height: 40px;
       border-radius: var(--radius-sm);
       display: flex;
       align-items: center;
       justify-content: center;
+      font-size: 17px;
       font-weight: 900;
-      font-size: 15px;
     }
-    .tx-icon.inc { background: var(--success-light); color: var(--success); }
-    .tx-icon.exp { background: var(--danger-light); color: var(--danger); }
+    .tx-badge-icon.inc { background: var(--success-light); color: var(--success); }
+    .tx-badge-icon.exp { background: var(--danger-light); color: var(--danger); }
     .tx-title {
-      font-size: 13px;
-      font-weight: 700;
+      font-size: 13.5px;
+      font-weight: 800;
       color: var(--text-main);
-      margin-bottom: 2px;
     }
     .tx-meta {
       font-size: 11px;
       color: var(--text-sub);
+      margin-top: 2px;
     }
-    .tx-right { text-align: right; }
-    .tx-amount { font-size: 14px; font-weight: 800; }
-    .tx-actions { font-size: 11px; margin-top: 3px; }
-    .tx-actions button {
+    .tx-right {
+      text-align: right;
+    }
+    .tx-amount {
+      font-size: 14.5px;
+      font-weight: 900;
+    }
+    .tx-btn-group {
+      font-size: 11px;
+      margin-top: 3px;
+    }
+    .tx-btn-group button {
       background: none;
       border: none;
       font-size: 11px;
       font-weight: 700;
       cursor: pointer;
     }
-    .btn-edit-tx { color: var(--primary); }
-    .btn-del-tx { color: var(--text-sub); margin-left: 6px; }
+    .btn-edit { color: var(--primary); }
+    .btn-del { color: var(--text-sub); margin-left: 8px; }
 
     .backup-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 8px;
+      gap: 10px;
       margin-top: 10px;
     }
-    .btn-outline {
+    .btn-backup {
       padding: 12px;
       border-radius: var(--radius-md);
-      font-size: 12px;
-      font-weight: 700;
+      font-size: 12.5px;
+      font-weight: 800;
       text-align: center;
       cursor: pointer;
-      border: 1px solid var(--input-border);
+      border: 1.5px solid var(--input-border);
       background: var(--input-bg);
       color: var(--text-main);
       display: block;
+    }
+
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.6);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      padding: 20px;
+    }
+    .modal-box {
+      width: 100%;
+      max-width: 340px;
+      background: var(--card-bg);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    }
+    .modal-title {
+      font-size: 16px;
+      font-weight: 900;
+      margin-bottom: 6px;
+    }
+    .modal-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+    .modal-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .btn-modal-cancel {
+      padding: 11px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--input-border);
+      background: transparent;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+    .btn-modal-save {
+      padding: 11px;
+      border-radius: var(--radius-md);
+      border: none;
+      background: var(--primary);
+      font-size: 13px;
+      font-weight: 800;
+      color: #FFFFFF;
+      cursor: pointer;
     }
   </style>
 </head>
@@ -421,129 +563,137 @@
     
     <header>
       <div>
-        <p class="brand-subtitle">Dompet Finansial</p>
+        <span class="brand-subtitle">Dompet Finansial</span>
         <h1 class="brand-title">KIM.WALLET</h1>
       </div>
-      <div class="header-actions">
-        <button type="button" onclick="toggleDarkMode()" id="themeToggleBtn" class="theme-btn">🌙</button>
-      </div>
+      <button type="button" onclick="toggleDarkMode()" id="themeToggleBtn" class="theme-toggle-btn">🌙</button>
     </header>
 
     <div class="hero-card">
-      <div class="hero-top">
-        <div class="hero-badge-wrap">
-          <span class="hero-badge">Total Saldo Bersih</span>
-          <button type="button" onclick="togglePrivacyMode()" id="privacyToggleBtn" class="hero-eye-btn" title="Mode Privasi">👁️</button>
+      <div class="hero-top-row">
+        <span class="hero-label">Total Saldo Bersih</span>
+        <div class="hero-tools">
+          <button type="button" onclick="togglePrivacyMode()" id="privacyToggleBtn" class="btn-circle-tool" title="Intip Saldo">👁️</button>
+          <span style="font-size: 11.5px; font-weight: 800; opacity: 0.9;">HKD</span>
         </div>
-        <span class="hero-currency">HKD (HK$)</span>
       </div>
 
-      <div class="hero-balance-wrap">
+      <div class="hero-balance-row">
         <div class="hero-balance" id="totalBalance">HK$ 0.00</div>
-        <button type="button" onclick="copyBalance()" id="copyBalanceBtn" class="hero-copy-btn">
+        <button type="button" onclick="copyBalance()" id="copyBalanceBtn" class="btn-copy-chip">
           <span id="copyIcon">📋</span>
           <span id="copyText">Salin</span>
         </button>
       </div>
-      
-      <div class="hero-grid">
-        <div class="hero-col">
+
+      <div class="hero-stats-grid">
+        <div class="stat-block">
           <span>Pemasukan</span>
-          <strong class="val-inc" id="totalIncome">+HK$ 0</strong>
+          <strong class="income-val" id="totalIncome">+HK$ 0</strong>
         </div>
-        <div class="hero-col">
+        <div class="stat-block">
           <span>Pengeluaran</span>
-          <strong class="val-exp" id="totalExpense">-HK$ 0</strong>
+          <strong class="expense-val" id="totalExpense">-HK$ 0</strong>
         </div>
       </div>
     </div>
 
     <div class="card">
-      <div class="section-header">
+      <div class="card-title-row">
         <div>
-          <span class="brand-subtitle">Anggaran Bulan Ini</span>
-          <h2 class="section-title" id="budgetRemainingLabel" style="font-size: 16px; margin-top: 2px;">Sisa: HK$ 0</h2>
+          <span style="font-size: 11px; font-weight: 800; color: var(--text-sub); text-transform: uppercase;">Anggaran Bulan Ini</span>
+          <h2 class="card-title" id="budgetRemainingLabel" style="margin-top: 2px;">Sisa: HK$ 0</h2>
         </div>
-        <button type="button" onclick="editBudget()" class="btn-pill">Atur Limit</button>
+        <button type="button" onclick="openBudgetModal()" class="btn-action-text">Atur Limit</button>
       </div>
 
-      <div class="progress-bar-bg">
-        <div id="budgetProgressBar" class="progress-bar-fill" style="width: 0%;"></div>
+      <div class="progress-track">
+        <div id="budgetProgressBar" class="progress-fill" style="width: 0%;"></div>
       </div>
 
-      <div class="budget-meta">
+      <div class="budget-info-row">
         <span id="budgetSpentText">Terpakai: HK$ 0 (0%)</span>
         <span id="budgetLimitText">Limit: HK$ 0</span>
       </div>
 
-      <div id="budgetWarningBox" class="warning-banner">
-        <span id="budgetWarningEmoji">🚨</span>
-        <span id="budgetWarningMsg">Peringatan anggaran aktif!</span>
+      <div id="budgetWarningBox" class="alert-chip">
+        <span id="budgetWarningEmoji">⚠️</span>
+        <span id="budgetWarningMsg">Status anggaran aman</span>
       </div>
     </div>
 
+    <div class="card">
+      <div class="card-title-row">
+        <h2 class="card-title">Statistik Pengeluaran</h2>
+        <span style="font-size: 11px; font-weight: 700; color: var(--text-muted);" id="statMonthBadge">Bulan Ini</span>
+      </div>
+      <div id="categoryBarsWrap" class="category-bars"></div>
+    </div>
+
     <div class="card" id="txFormSection">
-      <div class="section-header">
-        <h2 class="section-title" id="formTitle">Catat Transaksi</h2>
-        <button type="button" id="cancelEditBtn" onclick="cancelEdit()" style="display: none; background: none; border: none; color: var(--danger); font-size: 12px; font-weight: 700; cursor: pointer;">Batal</button>
+      <div class="card-title-row">
+        <h2 class="card-title" id="formTitle">Catat Transaksi</h2>
+        <button type="button" id="cancelEditBtn" onclick="cancelEdit()" style="display: none; background: none; border: none; color: var(--danger); font-size: 12px; font-weight: 800; cursor: pointer;">Batal</button>
       </div>
 
-      <div class="seg-control">
-        <button type="button" id="btnExpense" class="seg-btn active-exp" onclick="setType('expense')">Pengeluaran</button>
-        <button type="button" id="btnIncome" class="seg-btn" onclick="setType('income')">Pemasukan</button>
+      <div class="type-switcher">
+        <button type="button" id="btnExpense" class="btn-type active-expense" onclick="setType('expense')">Pengeluaran</button>
+        <button type="button" id="btnIncome" class="btn-type" onclick="setType('income')">Pemasukan</button>
       </div>
 
-      <form id="txActualForm" onsubmit="handleFormSubmit(event)" class="form-group">
-        <input id="amountInput" type="number" step="any" placeholder="Nominal (HK$)" class="input-box" required inputmode="decimal" />
+      <form id="txActualForm" onsubmit="handleFormSubmit(event)" class="form-inputs">
+        <input id="amountInput" type="number" step="any" placeholder="Nominal (HK$)" class="styled-input" required inputmode="decimal" />
 
-        <select id="categorySelect" class="input-box">
+        <select id="categorySelect" class="styled-input">
           <option value="🍜 Makan & Kafe">🍜 Makan / Cha Chaan Teng</option>
           <option value="🚇 MTR & Transport">🚇 MTR / Octopus</option>
-          <option value="🛍️ Belanja">🛍️ Belanja & Pasar</option>
+          <option value="🛍️ Belanja">🛍️ Belanja & Kebutuhan</option>
           <option value="🏠 Sewa & Utilitas">🏠 Sewa & Tagihan</option>
           <option value="💰 Tabungan">💰 Tabungan & Simpanan</option>
-          <option value="📈 Investasi">📈 Investasi & Saham</option>
+          <option value="📈 Investasi">📈 Investasi & Aset</option>
           <option value="💸 Kirim Uang (Remit)">💸 Kirim Uang (Remittance)</option>
           <option value="💼 Gaji">💼 Gaji / Upah</option>
-          <option value="✨ Lainnya">✨ Kebutuhan Lainnya</option>
+          <option value="✨ Lainnya">✨ Pengeluaran Lainnya</option>
         </select>
 
-        <input id="noteInput" type="text" placeholder="Catatan singkat (cth: Tsui Wah)" class="input-box" />
+        <input id="noteInput" type="text" placeholder="Catatan singkat (cth: Makan Siang)" class="styled-input" />
 
-        <button type="submit" id="submitTxBtn" class="btn-submit">Simpan Transaksi</button>
+        <button type="submit" id="submitTxBtn" class="btn-save-tx">Simpan Transaksi</button>
       </form>
     </div>
 
     <div>
-      <div class="section-header" style="margin-bottom: 10px; padding: 0 4px;">
-        <h2 class="section-title">Riwayat Catatan</h2>
-        <div style="font-size: 11px;">
-          <button type="button" onclick="exportToCSV()" style="background: none; border: none; color: var(--primary); font-weight: 700; cursor: pointer;">📥 Unduh CSV</button>
+      <div class="card-title-row" style="padding: 0 4px; margin-bottom: 10px;">
+        <h2 class="card-title">Riwayat Catatan</h2>
+        <div style="font-size: 11.5px;">
+          <button type="button" onclick="exportToCSV()" style="background: none; border: none; color: var(--primary); font-weight: 800; cursor: pointer;">📥 Unduh CSV</button>
           <span style="color: var(--text-sub); margin: 0 4px;">•</span>
-          <button type="button" onclick="clearAllData()" style="background: none; border: none; color: var(--danger); font-weight: 700; cursor: pointer;">Hapus Semua</button>
+          <button type="button" onclick="clearAllData()" style="background: none; border: none; color: var(--danger); font-weight: 800; cursor: pointer;">Hapus Semua</button>
         </div>
       </div>
 
-      <div class="card" style="padding: 12px; margin-bottom: 10px;">
-        <input id="searchKeyword" type="text" oninput="render()" placeholder="🔍 Cari catatan, kategori..." class="input-box" style="padding: 10px 12px; font-size: 12px;" />
-        <div class="filter-grid">
-          <select id="filterMonth" onchange="render()" class="input-box" style="padding: 10px; font-size: 12px;">
-            <option value="all">Semua Waktu</option>
-            <option value="this_month" selected>Bulan Ini</option>
-            <option value="last_month">Bulan Lalu</option>
-          </select>
-          <select id="filterCategory" onchange="render()" class="input-box" style="padding: 10px; font-size: 12px;">
-            <option value="all">Semua Kategori</option>
-            <option value="🍜 Makan & Kafe">🍜 Makan & Kafe</option>
-            <option value="🚇 MTR & Transport">🚇 MTR & Transport</option>
-            <option value="🛍️ Belanja">🛍️ Belanja</option>
-            <option value="🏠 Sewa & Utilitas">🏠 Sewa & Tagihan</option>
-            <option value="💰 Tabungan">💰 Tabungan</option>
-            <option value="📈 Investasi">📈 Investasi</option>
-            <option value="💸 Kirim Uang (Remit)">💸 Kirim Uang</option>
-            <option value="💼 Gaji">💼 Gaji</option>
-            <option value="✨ Lainnya">✨ Lainnya</option>
-          </select>
+      <div class="card" style="padding: 12px; margin-bottom: 12px;">
+        <div class="filter-wrap">
+          <input id="searchKeyword" type="text" oninput="render()" placeholder="🔍 Cari transaksi atau catatan..." class="styled-input" style="padding: 11px 14px; font-size: 13px;" />
+          <div class="filter-grid">
+            <select id="filterMonth" onchange="render()" class="styled-input" style="padding: 10px; font-size: 12px;">
+              <option value="all">Semua Waktu</option>
+              <option value="this_month" selected>Bulan Ini</option>
+              <option value="last_month">Bulan Lalu</option>
+            </select>
+            <select id="filterCategory" onchange="render()" class="styled-input" style="padding: 10px; font-size: 12px;">
+              <option value="all">Semua Kategori</option>
+              <option value="🍜 Makan & Kafe">🍜 Makan & Kafe</option>
+              <option value="🚇 MTR & Transport">🚇 MTR & Transport</option>
+              <option value="🛍️ Belanja">🛍️ Belanja</option>
+              <option value="🏠 Sewa & Utilitas">🏠 Sewa & Utilitas</option>
+              <option value="💰 Tabungan">💰 Tabungan</option>
+              <option value="📈 Investasi">📈 Investasi</option>
+              <option value="💸 Kirim Uang (Remit)">💸 Kirim Uang</option>
+              <option value="💼 Gaji">💼 Gaji</option>
+              <option value="✨ Lainnya">✨ Lainnya</option>
+            </select>
+          </div>
         </div>
       </div>
 
@@ -551,18 +701,30 @@
     </div>
 
     <div class="card">
-      <h2 class="section-title" style="font-size: 13px;">Cadangan & Pemulihan</h2>
-      <p style="font-size: 11px; color: var(--text-sub); margin-top: 2px;">Simpan salinan cadangan atau pulihkan data di HP baru.</p>
+      <h2 class="card-title" style="font-size: 14px;">Cadangan & Pemulihan (JSON)</h2>
+      <p style="font-size: 11.5px; color: var(--text-muted); margin-top: 2px;">Simpan salinan cadangan atau pulihkan ke HP baru.</p>
 
       <div class="backup-grid">
-        <button type="button" onclick="backupJSON()" class="btn-outline">💾 Cadangkan</button>
-        <label class="btn-outline">
-          📂 Pulihkan
+        <button type="button" onclick="backupJSON()" class="btn-backup">💾 Unduh Backup</button>
+        <label class="btn-backup">
+          📂 Pulihkan File
           <input type="file" id="restoreFileInput" accept=".json" onchange="restoreJSON(event)" style="display: none;" />
         </label>
       </div>
     </div>
 
+  </div>
+
+  <div id="budgetModal" class="modal-overlay">
+    <div class="modal-box">
+      <h3 class="modal-title">Batas Anggaran Bulanan</h3>
+      <p class="modal-desc">Tentukan batas pengeluaran maksimal sebulan (HK$).</p>
+      <input type="number" id="modalBudgetInput" class="styled-input" placeholder="Contoh: 8000" inputmode="decimal" />
+      <div class="modal-actions">
+        <button type="button" onclick="closeBudgetModal()" class="btn-modal-cancel">Batal</button>
+        <button type="button" onclick="saveBudgetFromModal()" class="btn-modal-save">Simpan Limit</button>
+      </div>
+    </div>
   </div>
 
   <script>
@@ -575,16 +737,28 @@
     var isPrivacyMode = localStorage.getItem('kim_wallet_privacy') === 'true';
     var rawCurrentBalance = 0;
 
+    var categoryColors = {
+      '🍜 Makan & Kafe': '#F87171',
+      '🚇 MTR & Transport': '#60A5FA',
+      '🛍️ Belanja': '#FBBF24',
+      '🏠 Sewa & Utilitas': '#A78BFA',
+      '💰 Tabungan': '#34D399',
+      '📈 Investasi': '#818CF8',
+      '💸 Kirim Uang (Remit)': '#2DD4BF',
+      '💼 Gaji': '#10B981',
+      '✨ Lainnya': '#94A3B8'
+    };
+
     function setType(type) {
       currentType = type;
       var bExp = document.getElementById('btnExpense');
       var bInc = document.getElementById('btnIncome');
       if (type === 'expense') {
-        bExp.className = "seg-btn active-exp";
-        bInc.className = "seg-btn";
+        bExp.className = "btn-type active-expense";
+        bInc.className = "btn-type";
       } else {
-        bInc.className = "seg-btn active-inc";
-        bExp.className = "seg-btn";
+        bInc.className = "btn-type active-income";
+        bExp.className = "btn-type";
       }
     }
 
@@ -596,7 +770,7 @@
       var note = document.getElementById('noteInput').value.trim();
 
       if (isNaN(amount) || amount <= 0) {
-        alert('Silakan masukkan nominal angka yang valid!');
+        alert('Silakan masukkan jumlah nominal HK$ yang valid!');
         return;
       }
 
@@ -628,6 +802,27 @@
 
       localStorage.setItem('kim_wallet_tx', JSON.stringify(transactions));
       render();
+    }
+
+    function openBudgetModal() {
+      document.getElementById('modalBudgetInput').value = monthlyBudget;
+      document.getElementById('budgetModal').style.display = 'flex';
+    }
+
+    function closeBudgetModal() {
+      document.getElementById('budgetModal').style.display = 'none';
+    }
+
+    function saveBudgetFromModal() {
+      var val = parseFloat(document.getElementById('modalBudgetInput').value);
+      if (!isNaN(val) && val > 0) {
+        monthlyBudget = val;
+        localStorage.setItem('kim_wallet_budget', monthlyBudget);
+        closeBudgetModal();
+        render();
+      } else {
+        alert('Masukkan nominal batas anggaran yang valid.');
+      }
     }
 
     function copyBalance() {
@@ -693,18 +888,6 @@
       var isDark = document.documentElement.classList.toggle('dark');
       localStorage.setItem('kim_wallet_theme', isDark ? 'dark' : 'light');
       document.getElementById('themeToggleBtn').innerText = isDark ? '☀️' : '🌙';
-    }
-
-    function editBudget() {
-      var val = prompt('Masukkan target limit bulanan (HK$):', monthlyBudget);
-      if (val !== null) {
-        var parsed = parseFloat(val);
-        if (!isNaN(parsed) && parsed > 0) {
-          monthlyBudget = parsed;
-          localStorage.setItem('kim_wallet_budget', monthlyBudget);
-          render();
-        }
-      }
     }
 
     function startEditTx(id) {
@@ -785,7 +968,7 @@
             alert('Data berhasil dipulihkan!');
           }
         } catch (err) {
-          alert('Format berkas cadangan tidak valid.');
+          alert('Format file cadangan tidak valid.');
         } finally {
           event.target.value = '';
         }
@@ -865,22 +1048,54 @@
         remainingLabel.innerText = isPrivacyMode ? 'Over: +HK$ •••' : 'Over: +HK$ ' + over.toLocaleString();
         remainingLabel.style.color = 'var(--danger)';
         progressBar.style.backgroundColor = 'var(--danger)';
-        warningBox.className = 'warning-banner alert-danger';
+        warningBox.className = 'alert-chip danger';
         warningEmoji.innerText = '🚨';
-        warningMsg.innerText = 'Pengeluaran melebihi batas!';
+        warningMsg.innerText = 'Pengeluaran melebihi batas anggaran!';
       } else if (percent >= 80) {
         remainingLabel.innerText = isPrivacyMode ? 'Sisa: HK$ •••' : 'Sisa: HK$ ' + remaining.toLocaleString();
         remainingLabel.style.color = 'var(--warning)';
         progressBar.style.backgroundColor = 'var(--warning)';
-        warningBox.className = 'warning-banner alert-warning';
+        warningBox.className = 'alert-chip warn';
         warningEmoji.innerText = '⚠️';
-        warningMsg.innerText = 'Pengeluaran mendekati limit 80%!';
+        warningMsg.innerText = 'Pengeluaran sudah mencapai 80%!';
       } else {
         remainingLabel.innerText = isPrivacyMode ? 'Sisa: HK$ •••' : 'Sisa: HK$ ' + remaining.toLocaleString();
         remainingLabel.style.color = 'var(--success)';
         progressBar.style.backgroundColor = 'var(--primary)';
-        warningBox.className = 'warning-banner';
+        warningBox.className = 'alert-chip';
+        warningBox.style.display = 'none';
       }
+    }
+
+    function updateCategoryBars(catTotals, totalExpenseThisMonth) {
+      var wrap = document.getElementById('categoryBarsWrap');
+      wrap.innerHTML = '';
+
+      var keys = Object.keys(catTotals);
+      if (keys.length === 0 || totalExpenseThisMonth === 0) {
+        wrap.innerHTML = '<div style="font-size: 12px; color: var(--text-sub); text-align: center; padding: 12px;">Belum ada pengeluaran bulan ini.</div>';
+        return;
+      }
+
+      keys.sort(function(a, b) { return catTotals[b] - catTotals[a]; });
+
+      keys.forEach(function(cat) {
+        var val = catTotals[cat];
+        var pct = Math.round((val / totalExpenseThisMonth) * 100);
+        var color = categoryColors[cat] || '#818CF8';
+
+        var item = document.createElement('div');
+        item.className = 'cat-bar-item';
+        item.innerHTML = 
+          '<div class="cat-bar-head">' +
+            '<span>' + cat + '</span>' +
+            '<span style="color: var(--text-muted);">' + (isPrivacyMode ? '•••' : 'HK$ ' + val.toLocaleString()) + ' (' + pct + '%)</span>' +
+          '</div>' +
+          '<div class="cat-bar-track">' +
+            '<div class="cat-bar-fill" style="width: ' + pct + '%; background: ' + color + ';"></div>' +
+          '</div>';
+        wrap.appendChild(item);
+      });
     }
 
     function render() {
@@ -888,6 +1103,7 @@
       var expense = 0;
       var currentMonthExpense = 0;
       var currentMonthYear = (new Date().getMonth()) + '-' + (new Date().getFullYear());
+      var catTotals = {};
 
       transactions.forEach(function(t) {
         if (t.type === 'income') {
@@ -896,6 +1112,7 @@
           expense += t.amount;
           if (t.monthYear === currentMonthYear || !t.monthYear) {
             currentMonthExpense += t.amount;
+            catTotals[t.category] = (catTotals[t.category] || 0) + t.amount;
           }
         }
       });
@@ -917,7 +1134,7 @@
 
           item.innerHTML = 
             '<div class="tx-left">' +
-              '<div class="tx-icon ' + (isInc ? 'inc' : 'exp') + '">' + (isInc ? '↓' : '↑') + '</div>' +
+              '<div class="tx-badge-icon ' + (isInc ? 'inc' : 'exp') + '">' + (isInc ? '↓' : '↑') + '</div>' +
               '<div>' +
                 '<p class="tx-title">' + t.note + '</p>' +
                 '<p class="tx-meta">' + t.date + ' • ' + t.category + '</p>' +
@@ -927,9 +1144,9 @@
               '<p class="tx-amount" style="color: ' + (isInc ? 'var(--success)' : 'inherit') + ';">' +
                 displayAmount +
               '</p>' +
-              '<div class="tx-actions">' +
-                '<button type="button" onclick="startEditTx(' + t.id + ')" class="btn-edit-tx">Edit</button>' +
-                '<button type="button" onclick="deleteTx(' + t.id + ')" class="btn-del-tx">Hapus</button>' +
+              '<div class="tx-btn-group">' +
+                '<button type="button" onclick="startEditTx(' + t.id + ')" class="btn-edit">Edit</button>' +
+                '<button type="button" onclick="deleteTx(' + t.id + ')" class="btn-del">Hapus</button>' +
               '</div>' +
             '</div>';
           listEl.appendChild(item);
@@ -950,6 +1167,7 @@
         : '-HK$ ' + expense.toLocaleString();
 
       updateBudgetUI(currentMonthExpense);
+      updateCategoryBars(catTotals, currentMonthExpense);
     }
 
     initTheme();
