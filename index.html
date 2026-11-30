@@ -1,34 +1,16 @@
-[00:19, 12/1/2026] KIM: <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>KIM.WALLET - Kelola Finansial HKD</title>
 
-  <!-- PWA & Konfigurasi Safari iOS -->
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="KIM.WALLET" />
   <meta name="application-name" content="KIM.WALLET" />
   <meta name="theme-color" content="#4F46E5" />
 
-  <!-- Logo Ikon Vektor KIM -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%…
-[00:39, 12/1/2026] KIM: <!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <title>KIM.WALLET - Kelola Finansial HKD</title>
-
-  <!-- PWA iOS Safari -->
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="KIM.WALLET" />
-  <meta name="application-name" content="KIM.WALLET" />
-  <meta name="theme-color" content="#4F46E5" />
-
-  <!-- Logo Ikon Vektor KIM -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236366F1'/%3E%3Cstop offset='100%25' stop-color='%233730A3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='128' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='central' fill='%23FFFFFF' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='900' font-size='150' letter-spacing='-4'%3EKIM%3C/text%3E%3Ctext x='50%25' y='74%25' text-anchor='middle' dominant-baseline='central' fill='%23A5B4FC' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='700' font-size='42' letter-spacing='10'%3EWALLET%3C/text%3E%3C/svg%3E" />
   <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236366F1'/%3E%3Cstop offset='100%25' stop-color='%233730A3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='128' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='central' fill='%23FFFFFF' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='900' font-size='150' letter-spacing='-4'%3EKIM%3C/text%3E%3Ctext x='50%25' y='74%25' text-anchor='middle' dominant-baseline='central' fill='%23A5B4FC' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='700' font-size='42' letter-spacing='10'%3EWALLET%3C/text%3E%3C/svg%3E" />
 
@@ -96,7 +78,6 @@
       gap: 16px;
     }
 
-    /* Header */
     header {
       display: flex;
       justify-content: space-between;
@@ -116,11 +97,6 @@
       letter-spacing: -0.5px;
       color: var(--text-main);
     }
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
     .theme-btn {
       width: 40px;
       height: 40px;
@@ -135,7 +111,6 @@
       cursor: pointer;
     }
 
-    /* Kartu */
     .card {
       background: var(--card-bg);
       border-radius: var(--radius-lg);
@@ -144,7 +119,6 @@
       box-shadow: var(--shadow);
     }
 
-    /* Kartu Saldo */
     .hero-card {
       background: linear-gradient(135deg, #4F46E5 0%, #3730A3 100%);
       border-radius: var(--radius-lg);
@@ -240,7 +214,6 @@
     .val-inc { color: #86EFAC; }
     .val-exp { color: #FDA4AF; }
 
-    /* Limit Anggaran */
     .section-header {
       display: flex;
       justify-content: space-between;
@@ -304,7 +277,6 @@
       display: flex;
     }
 
-    /* Pilihan Jenis Transaksi */
     .seg-control {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -316,16 +288,16 @@
       border-radius: var(--radius-md);
       font-size: 13px;
       font-weight: 700;
-      border: 1px solid var(--card-border);
+      border: 2px solid var(--card-border);
       background: var(--card-bg);
       color: var(--text-muted);
       cursor: pointer;
       text-align: center;
     }
     .seg-btn.active-exp {
-      background: var(--primary-light);
-      color: var(--primary);
-      border-color: var(--primary);
+      background: var(--danger-light);
+      color: var(--danger);
+      border-color: var(--danger);
     }
     .seg-btn.active-inc {
       background: var(--success-light);
@@ -333,7 +305,6 @@
       border-color: var(--success);
     }
 
-    /* Form Input */
     .form-group {
       display: flex;
       flex-direction: column;
@@ -363,8 +334,11 @@
       margin-top: 4px;
       box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35);
     }
+    .btn-submit:active {
+      transform: scale(0.98);
+      background: var(--primary-dark);
+    }
 
-    /* Filter & Riwayat Catatan */
     .filter-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -421,7 +395,6 @@
     .btn-edit-tx { color: var(--primary); }
     .btn-del-tx { color: var(--text-sub); margin-left: 6px; }
 
-    /* Backup */
     .backup-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -446,30 +419,28 @@
 
   <div class="app-container">
     
-    <!-- Header -->
     <header>
       <div>
         <p class="brand-subtitle">Dompet Finansial</p>
         <h1 class="brand-title">KIM.WALLET</h1>
       </div>
       <div class="header-actions">
-        <button onclick="toggleDarkMode()" id="themeToggleBtn" class="theme-btn">🌙</button>
+        <button type="button" onclick="toggleDarkMode()" id="themeToggleBtn" class="theme-btn">🌙</button>
       </div>
     </header>
 
-    <!-- Kartu Saldo Utama -->
     <div class="hero-card">
       <div class="hero-top">
         <div class="hero-badge-wrap">
           <span class="hero-badge">Total Saldo Bersih</span>
-          <button onclick="togglePrivacyMode()" id="privacyToggleBtn" class="hero-eye-btn" title="Mode Privasi">👁️</button>
+          <button type="button" onclick="togglePrivacyMode()" id="privacyToggleBtn" class="hero-eye-btn" title="Mode Privasi">👁️</button>
         </div>
         <span class="hero-currency">HKD (HK$)</span>
       </div>
 
       <div class="hero-balance-wrap">
         <div class="hero-balance" id="totalBalance">HK$ 0.00</div>
-        <button onclick="copyBalance()" id="copyBalanceBtn" class="hero-copy-btn" title="Salin Saldo">
+        <button type="button" onclick="copyBalance()" id="copyBalanceBtn" class="hero-copy-btn">
           <span id="copyIcon">📋</span>
           <span id="copyText">Salin</span>
         </button>
@@ -487,14 +458,13 @@
       </div>
     </div>
 
-    <!-- Limit Anggaran Bulanan -->
     <div class="card">
       <div class="section-header">
         <div>
           <span class="brand-subtitle">Anggaran Bulan Ini</span>
           <h2 class="section-title" id="budgetRemainingLabel" style="font-size: 16px; margin-top: 2px;">Sisa: HK$ 0</h2>
         </div>
-        <button onclick="editBudget()" class="btn-pill">Atur Limit</button>
+        <button type="button" onclick="editBudget()" class="btn-pill">Atur Limit</button>
       </div>
 
       <div class="progress-bar-bg">
@@ -512,20 +482,19 @@
       </div>
     </div>
 
-    <!-- Catat Transaksi -->
     <div class="card" id="txFormSection">
       <div class="section-header">
         <h2 class="section-title" id="formTitle">Catat Transaksi</h2>
-        <button id="cancelEditBtn" onclick="cancelEdit()" style="display: none; background: none; border: none; color: var(--danger); font-size: 12px; font-weight: 700; cursor: pointer;">Batal</button>
+        <button type="button" id="cancelEditBtn" onclick="cancelEdit()" style="display: none; background: none; border: none; color: var(--danger); font-size: 12px; font-weight: 700; cursor: pointer;">Batal</button>
       </div>
 
       <div class="seg-control">
-        <button id="btnExpense" class="seg-btn active-exp" onclick="setType('expense')">Pengeluaran</button>
-        <button id="btnIncome" class="seg-btn" onclick="setType('income')">Pemasukan</button>
+        <button type="button" id="btnExpense" class="seg-btn active-exp" onclick="setType('expense')">Pengeluaran</button>
+        <button type="button" id="btnIncome" class="seg-btn" onclick="setType('income')">Pemasukan</button>
       </div>
 
-      <div class="form-group">
-        <input id="amountInput" type="number" step="any" placeholder="Nominal (HK$)" class="input-box" />
+      <form id="txActualForm" onsubmit="handleFormSubmit(event)" class="form-group">
+        <input id="amountInput" type="number" step="any" placeholder="Nominal (HK$)" class="input-box" required inputmode="decimal" />
 
         <select id="categorySelect" class="input-box">
           <option value="🍜 Makan & Kafe">🍜 Makan / Cha Chaan Teng</option>
@@ -541,22 +510,20 @@
 
         <input id="noteInput" type="text" placeholder="Catatan singkat (cth: Tsui Wah)" class="input-box" />
 
-        <button id="submitTxBtn" onclick="saveTransaction()" class="btn-submit">Simpan Transaksi</button>
-      </div>
+        <button type="submit" id="submitTxBtn" class="btn-submit">Simpan Transaksi</button>
+      </form>
     </div>
 
-    <!-- Riwayat Transaksi -->
     <div>
       <div class="section-header" style="margin-bottom: 10px; padding: 0 4px;">
         <h2 class="section-title">Riwayat Catatan</h2>
         <div style="font-size: 11px;">
-          <button onclick="exportToCSV()" style="background: none; border: none; color: var(--primary); font-weight: 700; cursor: pointer;">📥 Unduh CSV</button>
+          <button type="button" onclick="exportToCSV()" style="background: none; border: none; color: var(--primary); font-weight: 700; cursor: pointer;">📥 Unduh CSV</button>
           <span style="color: var(--text-sub); margin: 0 4px;">•</span>
-          <button onclick="clearAllData()" style="background: none; border: none; color: var(--danger); font-weight: 700; cursor: pointer;">Hapus Semua</button>
+          <button type="button" onclick="clearAllData()" style="background: none; border: none; color: var(--danger); font-weight: 700; cursor: pointer;">Hapus Semua</button>
         </div>
       </div>
 
-      <!-- Filter Box -->
       <div class="card" style="padding: 12px; margin-bottom: 10px;">
         <input id="searchKeyword" type="text" oninput="render()" placeholder="🔍 Cari catatan, kategori..." class="input-box" style="padding: 10px 12px; font-size: 12px;" />
         <div class="filter-grid">
@@ -583,13 +550,12 @@
       <div id="txList"></div>
     </div>
 
-    <!-- Cadangan Data -->
     <div class="card">
       <h2 class="section-title" style="font-size: 13px;">Cadangan & Pemulihan</h2>
       <p style="font-size: 11px; color: var(--text-sub); margin-top: 2px;">Simpan salinan cadangan atau pulihkan data di HP baru.</p>
 
       <div class="backup-grid">
-        <button onclick="backupJSON()" class="btn-outline">💾 Cadangkan</button>
+        <button type="button" onclick="backupJSON()" class="btn-outline">💾 Cadangkan</button>
         <label class="btn-outline">
           📂 Pulihkan
           <input type="file" id="restoreFileInput" accept=".json" onchange="restoreJSON(event)" style="display: none;" />
@@ -600,27 +566,81 @@
   </div>
 
   <script>
-    // Bersihkan kunci PIN secara permanen
     localStorage.removeItem('kim_wallet_pin');
 
-    let currentType = 'expense';
-    let editingTxId = null;
-    let transactions = JSON.parse(localStorage.getItem('kim_wallet_tx')) || [];
-    let monthlyBudget = parseFloat(localStorage.getItem('kim_wallet_budget')) || 8000;
-    let isPrivacyMode = localStorage.getItem('kim_wallet_privacy') === 'true';
-    let rawCurrentBalance = 0;
+    var currentType = 'expense';
+    var editingTxId = null;
+    var transactions = JSON.parse(localStorage.getItem('kim_wallet_tx')) || [];
+    var monthlyBudget = parseFloat(localStorage.getItem('kim_wallet_budget')) || 8000;
+    var isPrivacyMode = localStorage.getItem('kim_wallet_privacy') === 'true';
+    var rawCurrentBalance = 0;
 
-    /* SALIN SALDO */
+    function setType(type) {
+      currentType = type;
+      var bExp = document.getElementById('btnExpense');
+      var bInc = document.getElementById('btnIncome');
+      if (type === 'expense') {
+        bExp.className = "seg-btn active-exp";
+        bInc.className = "seg-btn";
+      } else {
+        bInc.className = "seg-btn active-inc";
+        bExp.className = "seg-btn";
+      }
+    }
+
+    function handleFormSubmit(e) {
+      if (e) e.preventDefault();
+      var amountInput = document.getElementById('amountInput');
+      var amount = parseFloat(amountInput.value);
+      var category = document.getElementById('categorySelect').value;
+      var note = document.getElementById('noteInput').value.trim();
+
+      if (isNaN(amount) || amount <= 0) {
+        alert('Silakan masukkan nominal angka yang valid!');
+        return;
+      }
+
+      if (editingTxId !== null) {
+        var idx = transactions.findIndex(function(t) { return t.id === editingTxId; });
+        if (idx !== -1) {
+          transactions[idx].type = currentType;
+          transactions[idx].amount = amount;
+          transactions[idx].category = category;
+          transactions[idx].note = note || category;
+        }
+        cancelEdit();
+      } else {
+        var now = new Date();
+        var tx = {
+          id: Date.now(),
+          type: currentType,
+          amount: amount,
+          category: category,
+          note: note || category,
+          date: now.toLocaleDateString('id-ID', { day: 'numeric', month: 'short' }),
+          isoDate: now.toISOString().split('T')[0],
+          monthYear: now.getMonth() + '-' + now.getFullYear()
+        };
+        transactions.unshift(tx);
+        amountInput.value = '';
+        document.getElementById('noteInput').value = '';
+      }
+
+      localStorage.setItem('kim_wallet_tx', JSON.stringify(transactions));
+      render();
+    }
+
     function copyBalance() {
-      const textToCopy = HK$ ${rawCurrentBalance.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })};
-      const onSuccess = () => {
-        const btn = document.getElementById('copyBalanceBtn');
-        const icon = document.getElementById('copyIcon');
-        const text = document.getElementById('copyText');
+      var textToCopy = 'HK$ ' + rawCurrentBalance.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      var btn = document.getElementById('copyBalanceBtn');
+      var icon = document.getElementById('copyIcon');
+      var text = document.getElementById('copyText');
+
+      var onSuccess = function() {
         btn.classList.add('copied');
         icon.innerText = '✓';
         text.innerText = 'Tersalin';
-        setTimeout(() => {
+        setTimeout(function() {
           btn.classList.remove('copied');
           icon.innerText = '📋';
           text.innerText = 'Salin';
@@ -628,14 +648,16 @@
       };
 
       if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(textToCopy).then(onSuccess).catch(() => fallbackCopy(textToCopy, onSuccess));
+        navigator.clipboard.writeText(textToCopy).then(onSuccess).catch(function() {
+          fallbackCopy(textToCopy, onSuccess);
+        });
       } else {
         fallbackCopy(textToCopy, onSuccess);
       }
     }
 
     function fallbackCopy(text, cb) {
-      const ta = document.createElement('textarea');
+      var ta = document.createElement('textarea');
       ta.value = text;
       ta.style.position = 'fixed';
       ta.style.left = '-9999px';
@@ -649,17 +671,15 @@
       document.body.removeChild(ta);
     }
 
-    /* PRIVASI */
     function togglePrivacyMode() {
       isPrivacyMode = !isPrivacyMode;
       localStorage.setItem('kim_wallet_privacy', isPrivacyMode);
       render();
     }
 
-    /* TEMA */
     function initTheme() {
-      const savedTheme = localStorage.getItem('kim_wallet_theme');
-      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var savedTheme = localStorage.getItem('kim_wallet_theme');
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
       if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
         document.documentElement.classList.add('dark');
         document.getElementById('themeToggleBtn').innerText = '☀️';
@@ -670,29 +690,15 @@
     }
 
     function toggleDarkMode() {
-      const isDark = document.documentElement.classList.toggle('dark');
+      var isDark = document.documentElement.classList.toggle('dark');
       localStorage.setItem('kim_wallet_theme', isDark ? 'dark' : 'light');
       document.getElementById('themeToggleBtn').innerText = isDark ? '☀️' : '🌙';
     }
 
-    /* TRANSAKSI */
-    function setType(type) {
-      currentType = type;
-      const bExp = document.getElementById('btnExpense');
-      const bInc = document.getElementById('btnIncome');
-      if (type === 'expense') {
-        bExp.className = "seg-btn active-exp";
-        bInc.className = "seg-btn";
-      } else {
-        bInc.className = "seg-btn active-inc";
-        bExp.className = "seg-btn";
-      }
-    }
-
     function editBudget() {
-      const val = prompt('Masukkan target limit bulanan (HK$):', monthlyBudget);
+      var val = prompt('Masukkan target limit bulanan (HK$):', monthlyBudget);
       if (val !== null) {
-        const parsed = parseFloat(val);
+        var parsed = parseFloat(val);
         if (!isNaN(parsed) && parsed > 0) {
           monthlyBudget = parsed;
           localStorage.setItem('kim_wallet_budget', monthlyBudget);
@@ -702,7 +708,7 @@
     }
 
     function startEditTx(id) {
-      const tx = transactions.find(t => t.id === id);
+      var tx = transactions.find(function(t) { return t.id === id; });
       if (!tx) return;
       editingTxId = id;
       setType(tx.type);
@@ -725,49 +731,9 @@
       setType('expense');
     }
 
-    function saveTransaction() {
-      const amount = parseFloat(document.getElementById('amountInput').value);
-      const category = document.getElementById('categorySelect').value;
-      const note = document.getElementById('noteInput').value.trim();
-
-      if (!amount || amount <= 0) {
-        alert('Masukkan nominal HK$ yang valid');
-        return;
-      }
-
-      if (editingTxId !== null) {
-        const idx = transactions.findIndex(t => t.id === editingTxId);
-        if (idx !== -1) {
-          transactions[idx].type = currentType;
-          transactions[idx].amount = amount;
-          transactions[idx].category = category;
-          transactions[idx].note = note || category;
-        }
-        cancelEdit();
-      } else {
-        const now = new Date();
-        const tx = {
-          id: Date.now(),
-          type: currentType,
-          amount,
-          category,
-          note: note || category,
-          date: now.toLocaleDateString('id-ID', { day: 'numeric', month: 'short' }),
-          isoDate: now.toISOString().split('T')[0],
-          monthYear: ${now.getMonth()}-${now.getFullYear()}
-        };
-        transactions.unshift(tx);
-        document.getElementById('amountInput').value = '';
-        document.getElementById('noteInput').value = '';
-      }
-
-      localStorage.setItem('kim_wallet_tx', JSON.stringify(transactions));
-      render();
-    }
-
     function deleteTx(id) {
       if (editingTxId === id) cancelEdit();
-      transactions = transactions.filter(t => t.id !== id);
+      transactions = transactions.filter(function(t) { return t.id !== id; });
       localStorage.setItem('kim_wallet_tx', JSON.stringify(transactions));
       render();
     }
@@ -782,33 +748,33 @@
     }
 
     function backupJSON() {
-      const backupData = {
+      var backupData = {
         app: 'KIM.WALLET',
         exportedAt: new Date().toISOString(),
         currency: 'HKD',
         budget: monthlyBudget,
-        transactions
+        transactions: transactions
       };
-      const blob = new Blob([JSON.stringify(backupData, null, 2)], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const link = document.createElement('a');
+      var blob = new Blob([JSON.stringify(backupData, null, 2)], { type: 'application/json' });
+      var url = URL.createObjectURL(blob);
+      var link = document.createElement('a');
       link.href = url;
-      link.download = KIM_WALLET_${new Date().toISOString().split('T')[0]}.json;
+      link.download = 'KIM_WALLET_' + (new Date().toISOString().split('T')[0]) + '.json';
       link.click();
       URL.revokeObjectURL(url);
     }
 
     function restoreJSON(event) {
-      const file = event.target.files[0];
+      var file = event.target.files[0];
       if (!file) return;
-      const reader = new FileReader();
+      var reader = new FileReader();
       reader.onload = function(e) {
         try {
-          const parsed = JSON.parse(e.target.result);
-          const importedTx = Array.isArray(parsed) ? parsed : parsed.transactions;
+          var parsed = JSON.parse(e.target.result);
+          var importedTx = Array.isArray(parsed) ? parsed : parsed.transactions;
           if (!Array.isArray(importedTx)) throw new Error();
 
-          if (confirm(Pulihkan ${importedTx.length} transaksi cadangan?)) {
+          if (confirm('Pulihkan ' + importedTx.length + ' transaksi cadangan?')) {
             transactions = importedTx;
             localStorage.setItem('kim_wallet_tx', JSON.stringify(transactions));
             if (parsed.budget) {
@@ -828,87 +794,89 @@
     }
 
     function getFilteredTransactions() {
-      const monthFilter = document.getElementById('filterMonth').value;
-      const catFilter = document.getElementById('filterCategory').value;
-      const keyword = document.getElementById('searchKeyword').value.trim().toLowerCase();
+      var monthFilter = document.getElementById('filterMonth').value;
+      var catFilter = document.getElementById('filterCategory').value;
+      var keyword = document.getElementById('searchKeyword').value.trim().toLowerCase();
 
-      const now = new Date();
-      const thisMonthYear = ${now.getMonth()}-${now.getFullYear()};
-      const lastMonthDate = new Date(now.getFullYear(), now.getMonth() - 1, 1);
-      const lastMonthYear = ${lastMonthDate.getMonth()}-${lastMonthDate.getFullYear()};
+      var now = new Date();
+      var thisMonthYear = now.getMonth() + '-' + now.getFullYear();
+      var lastMonthDate = new Date(now.getFullYear(), now.getMonth() - 1, 1);
+      var lastMonthYear = lastMonthDate.getMonth() + '-' + lastMonthDate.getFullYear();
 
-      return transactions.filter(t => {
-        let matchMonth = true;
+      return transactions.filter(function(t) {
+        var matchMonth = true;
         if (monthFilter === 'this_month') matchMonth = (t.monthYear === thisMonthYear || !t.monthYear);
         else if (monthFilter === 'last_month') matchMonth = (t.monthYear === lastMonthYear);
 
-        let matchCat = (catFilter === 'all') || (t.category === catFilter);
-        let matchKw = !keyword || (t.note || '').toLowerCase().includes(keyword) || (t.category || '').toLowerCase().includes(keyword) || t.amount.toString().includes(keyword);
+        var matchCat = (catFilter === 'all') || (t.category === catFilter);
+        var matchKw = !keyword || (t.note || '').toLowerCase().includes(keyword) || (t.category || '').toLowerCase().includes(keyword) || t.amount.toString().includes(keyword);
 
         return matchMonth && matchCat && matchKw;
       });
     }
 
     function exportToCSV() {
-      const dataToExport = getFilteredTransactions();
+      var dataToExport = getFilteredTransactions();
       if (dataToExport.length === 0) {
         alert('Tidak ada transaksi untuk diekspor.');
         return;
       }
 
-      const headers = ['ID', 'Tanggal', 'Jenis', 'Kategori', 'Nominal (HK$)', 'Catatan'];
-      const rows = dataToExport.map(t => [
-        t.id,
-        t.isoDate || t.date,
-        t.type === 'income' ? 'Pemasukan' : 'Pengeluaran',
-        "${(t.category || '').replace(/"/g, '""')}",
-        t.amount,
-        "${(t.note || '').replace(/"/g, '""')}"
-      ]);
+      var headers = ['ID', 'Tanggal', 'Jenis', 'Kategori', 'Nominal (HK$)', 'Catatan'];
+      var rows = dataToExport.map(function(t) {
+        return [
+          t.id,
+          t.isoDate || t.date,
+          t.type === 'income' ? 'Pemasukan' : 'Pengeluaran',
+          '"' + (t.category || '').replace(/"/g, '""') + '"',
+          t.amount,
+          '"' + (t.note || '').replace(/"/g, '""') + '"'
+        ];
+      });
 
-      const csvContent = '\uFEFF' + [headers.join(','), ...rows.map(r => r.join(','))].join('\r\n');
-      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
-      const url = URL.createObjectURL(blob);
-      const link = document.createElement('a');
+      var csvContent = '\uFEFF' + [headers.join(','), ...rows.map(function(r) { return r.join(','); })].join('\r\n');
+      var blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      var url = URL.createObjectURL(blob);
+      var link = document.createElement('a');
       link.href = url;
-      link.download = KIM_WALLET_${new Date().toISOString().split('T')[0]}.csv;
+      link.download = 'KIM_WALLET_' + (new Date().toISOString().split('T')[0]) + '.csv';
       link.click();
       URL.revokeObjectURL(url);
     }
 
     function updateBudgetUI(currentMonthExpense) {
-      const remaining = monthlyBudget - currentMonthExpense;
-      const percent = Math.min((currentMonthExpense / monthlyBudget) * 100, 100);
+      var remaining = monthlyBudget - currentMonthExpense;
+      var percent = Math.min((currentMonthExpense / monthlyBudget) * 100, 100);
 
-      const remainingLabel = document.getElementById('budgetRemainingLabel');
-      const spentText = document.getElementById('budgetSpentText');
-      const limitText = document.getElementById('budgetLimitText');
-      const progressBar = document.getElementById('budgetProgressBar');
-      const warningBox = document.getElementById('budgetWarningBox');
-      const warningEmoji = document.getElementById('budgetWarningEmoji');
-      const warningMsg = document.getElementById('budgetWarningMsg');
+      var remainingLabel = document.getElementById('budgetRemainingLabel');
+      var spentText = document.getElementById('budgetSpentText');
+      var limitText = document.getElementById('budgetLimitText');
+      var progressBar = document.getElementById('budgetProgressBar');
+      var warningBox = document.getElementById('budgetWarningBox');
+      var warningEmoji = document.getElementById('budgetWarningEmoji');
+      var warningMsg = document.getElementById('budgetWarningMsg');
 
-      limitText.innerText = Limit: ${isPrivacyMode ? 'HK$ •••' : 'HK$ ' + monthlyBudget.toLocaleString()};
-      spentText.innerText = Terpakai: ${isPrivacyMode ? 'HK$ •••' : 'HK$ ' + currentMonthExpense.toLocaleString()} (${Math.round((currentMonthExpense / monthlyBudget) * 100)}%);
-      progressBar.style.width = ${percent}%;
+      limitText.innerText = 'Limit: ' + (isPrivacyMode ? 'HK$ •••' : 'HK$ ' + monthlyBudget.toLocaleString());
+      spentText.innerText = 'Terpakai: ' + (isPrivacyMode ? 'HK$ •••' : 'HK$ ' + currentMonthExpense.toLocaleString()) + ' (' + Math.round((currentMonthExpense / monthlyBudget) * 100) + '%)';
+      progressBar.style.width = percent + '%';
 
       if (currentMonthExpense > monthlyBudget) {
-        const over = currentMonthExpense - monthlyBudget;
-        remainingLabel.innerText = isPrivacyMode ? 'Over: +HK$ •••' : Over: +HK$ ${over.toLocaleString()};
+        var over = currentMonthExpense - monthlyBudget;
+        remainingLabel.innerText = isPrivacyMode ? 'Over: +HK$ •••' : 'Over: +HK$ ' + over.toLocaleString();
         remainingLabel.style.color = 'var(--danger)';
         progressBar.style.backgroundColor = 'var(--danger)';
         warningBox.className = 'warning-banner alert-danger';
         warningEmoji.innerText = '🚨';
         warningMsg.innerText = 'Pengeluaran melebihi batas!';
       } else if (percent >= 80) {
-        remainingLabel.innerText = isPrivacyMode ? 'Sisa: HK$ •••' : Sisa: HK$ ${remaining.toLocaleString()};
+        remainingLabel.innerText = isPrivacyMode ? 'Sisa: HK$ •••' : 'Sisa: HK$ ' + remaining.toLocaleString();
         remainingLabel.style.color = 'var(--warning)';
         progressBar.style.backgroundColor = 'var(--warning)';
         warningBox.className = 'warning-banner alert-warning';
         warningEmoji.innerText = '⚠️';
         warningMsg.innerText = 'Pengeluaran mendekati limit 80%!';
       } else {
-        remainingLabel.innerText = isPrivacyMode ? 'Sisa: HK$ •••' : Sisa: HK$ ${remaining.toLocaleString()};
+        remainingLabel.innerText = isPrivacyMode ? 'Sisa: HK$ •••' : 'Sisa: HK$ ' + remaining.toLocaleString();
         remainingLabel.style.color = 'var(--success)';
         progressBar.style.backgroundColor = 'var(--primary)';
         warningBox.className = 'warning-banner';
@@ -916,14 +884,15 @@
     }
 
     function render() {
-      let income = 0;
-      let expense = 0;
-      let currentMonthExpense = 0;
-      const currentMonthYear = ${new Date().getMonth()}-${new Date().getFullYear()};
+      var income = 0;
+      var expense = 0;
+      var currentMonthExpense = 0;
+      var currentMonthYear = (new Date().getMonth()) + '-' + (new Date().getFullYear());
 
-      transactions.forEach(t => {
-        if (t.type === 'income') income += t.amount;
-        else {
+      transactions.forEach(function(t) {
+        if (t.type === 'income') {
+          income += t.amount;
+        } else {
           expense += t.amount;
           if (t.monthYear === currentMonthYear || !t.monthYear) {
             currentMonthExpense += t.amount;
@@ -931,39 +900,38 @@
         }
       });
 
-      const filtered = getFilteredTransactions();
-      const listEl = document.getElementById('txList');
+      var filtered = getFilteredTransactions();
+      var listEl = document.getElementById('txList');
       listEl.innerHTML = '';
 
       if (filtered.length === 0) {
-        listEl.innerHTML = <div class="card" style="text-align: center; color: var(--text-sub); font-size: 12px; padding: 30px;">Belum ada catatan transaksi.</div>;
+        listEl.innerHTML = '<div class="card" style="text-align: center; color: var(--text-sub); font-size: 12px; padding: 30px;">Belum ada catatan transaksi.</div>';
       } else {
-        filtered.forEach(t => {
-          const isInc = t.type === 'income';
-          const item = document.createElement('div');
+        filtered.forEach(function(t) {
+          var isInc = t.type === 'income';
+          var item = document.createElement('div');
           item.className = "tx-item";
-          const displayAmount = isPrivacyMode 
-            ? ${isInc ? '+' : '-'}HK$ ••••• 
-            : ${isInc ? '+' : '-'}HK$ ${t.amount.toLocaleString()};
+          var displayAmount = isPrivacyMode 
+            ? (isInc ? '+' : '-') + 'HK$ •••••' 
+            : (isInc ? '+' : '-') + 'HK$ ' + t.amount.toLocaleString();
 
-          item.innerHTML = `
-            <div class="tx-left">
-              <div class="tx-icon ${isInc ? 'inc' : 'exp'}">${isInc ? '↓' : '↑'}</div>
-              <div>
-                <p class="tx-title">${t.note}</p>
-                <p class="tx-meta">${t.date} • ${t.category}</p>
-              </div>
-            </div>
-            <div class="tx-right">
-              <p class="tx-amount" style="color: ${isInc ? 'var(--success)' : 'inherit'};">
-                ${displayAmount}
-              </p>
-              <div class="tx-actions">
-                <button onclick="startEditTx(${t.id})" class="btn-edit-tx">Edit</button>
-                <button onclick="deleteTx(${t.id})" class="btn-del-tx">Hapus</button>
-              </div>
-            </div>
-          `;
+          item.innerHTML = 
+            '<div class="tx-left">' +
+              '<div class="tx-icon ' + (isInc ? 'inc' : 'exp') + '">' + (isInc ? '↓' : '↑') + '</div>' +
+              '<div>' +
+                '<p class="tx-title">' + t.note + '</p>' +
+                '<p class="tx-meta">' + t.date + ' • ' + t.category + '</p>' +
+              '</div>' +
+            '</div>' +
+            '<div class="tx-right">' +
+              '<p class="tx-amount" style="color: ' + (isInc ? 'var(--success)' : 'inherit') + ';">' +
+                displayAmount +
+              '</p>' +
+              '<div class="tx-actions">' +
+                '<button type="button" onclick="startEditTx(' + t.id + ')" class="btn-edit-tx">Edit</button>' +
+                '<button type="button" onclick="deleteTx(' + t.id + ')" class="btn-del-tx">Hapus</button>' +
+              '</div>' +
+            '</div>';
           listEl.appendChild(item);
         });
       }
@@ -973,13 +941,13 @@
       document.getElementById('privacyToggleBtn').innerText = isPrivacyMode ? '🙈' : '👁️';
       document.getElementById('totalBalance').innerText = isPrivacyMode 
         ? 'HK$ ••••••' 
-        : HK$ ${rawCurrentBalance.toLocaleString('en-US', { minimumFractionDigits: 2 })};
+        : 'HK$ ' + rawCurrentBalance.toLocaleString('en-US', { minimumFractionDigits: 2 });
       document.getElementById('totalIncome').innerText = isPrivacyMode 
         ? '+HK$ •••' 
-        : +HK$ ${income.toLocaleString()};
+        : '+HK$ ' + income.toLocaleString();
       document.getElementById('totalExpense').innerText = isPrivacyMode 
         ? '-HK$ •••' 
-        : -HK$ ${expense.toLocaleString()};
+        : '-HK$ ' + expense.toLocaleString();
 
       updateBudgetUI(currentMonthExpense);
     }
