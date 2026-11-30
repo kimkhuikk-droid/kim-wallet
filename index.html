@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>KIM.WALLET - Kelola Finansial HKD</title>
 
-  <!-- Pengaturan PWA & Home Screen iPhone / Safari -->
+  <!-- PWA & Konfigurasi Safari iOS -->
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="KIM.WALLET" />
@@ -15,9 +15,6 @@
   <!-- Logo Ikon Vektor KIM -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236366F1'/%3E%3Cstop offset='100%25' stop-color='%233730A3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='128' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='central' fill='%23FFFFFF' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='900' font-size='150' letter-spacing='-4'%3EKIM%3C/text%3E%3Ctext x='50%25' y='74%25' text-anchor='middle' dominant-baseline='central' fill='%23A5B4FC' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='700' font-size='42' letter-spacing='10'%3EWALLET%3C/text%3E%3C/svg%3E" />
   <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236366F1'/%3E%3Cstop offset='100%25' stop-color='%233730A3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='128' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='central' fill='%23FFFFFF' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='900' font-size='150' letter-spacing='-4'%3EKIM%3C/text%3E%3Ctext x='50%25' y='74%25' text-anchor='middle' dominant-baseline='central' fill='%23A5B4FC' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='700' font-size='42' letter-spacing='10'%3EWALLET%3C/text%3E%3C/svg%3E" />
-
-  <!-- Web App Manifest Tersemat -->
-  <link rel="manifest" href="data:application/json;charset=utf-8,%7B%22name%22%3A%22KIM.WALLET%22%2C%22short_name%22%3A%22KIM.WALLET%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23F4F4F8%22%2C%22theme_color%22%3A%22%234F46E5%22%7D" />
 
   <style>
     :root {
@@ -63,7 +60,7 @@
       margin: 0;
       padding: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
     }
 
     body {
@@ -72,7 +69,7 @@
       padding: 16px 16px 90px 16px;
       display: flex;
       justify-content: center;
-      transition: background-color 0.2s, color 0.2s;
+      min-height: 100vh;
     }
 
     .app-container {
@@ -83,18 +80,24 @@
       gap: 16px;
     }
 
-    /* Layar PIN */
+    /* Overlay PIN Responsif */
     #pinLockOverlay {
       position: fixed;
-      inset: 0;
-      z-index: 9999;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 99999;
       background: var(--bg);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       padding: 24px;
+      user-select: none;
+      -webkit-user-select: none;
     }
+
     .pin-box {
       width: 100%;
       max-width: 320px;
@@ -103,86 +106,109 @@
       align-items: center;
       text-align: center;
     }
+
     .pin-logo {
-      width: 64px;
-      height: 64px;
-      border-radius: 20px;
+      width: 70px;
+      height: 70px;
+      border-radius: 22px;
       background: linear-gradient(135deg, var(--primary), #3730A3);
       color: #FFF;
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 900;
-      font-size: 20px;
+      font-size: 22px;
       margin-bottom: 16px;
-      box-shadow: 0 8px 24px -4px rgba(99, 102, 241, 0.4);
+      box-shadow: 0 10px 25px -4px rgba(99, 102, 241, 0.45);
     }
+
     .pin-title {
-      font-size: 20px;
+      font-size: 22px;
       font-weight: 900;
       color: var(--text-main);
-      margin-bottom: 4px;
+      margin-bottom: 6px;
     }
+
     .pin-subtitle {
-      font-size: 12px;
+      font-size: 13px;
       font-weight: 600;
       color: var(--text-sub);
       margin-bottom: 24px;
+      min-height: 20px;
     }
+
     .pin-dots {
       display: flex;
-      gap: 16px;
-      margin-bottom: 32px;
+      gap: 18px;
+      margin-bottom: 30px;
     }
+
     .pin-dot {
-      width: 14px;
-      height: 14px;
+      width: 16px;
+      height: 16px;
       border-radius: 50%;
       border: 2px solid var(--text-sub);
       background: transparent;
-      transition: all 0.2s ease;
+      transition: all 0.15s ease;
     }
+
     .pin-dot.filled {
       background: var(--primary);
       border-color: var(--primary);
-      transform: scale(1.15);
+      transform: scale(1.2);
     }
+
     .pin-dot.error {
       background: var(--danger);
       border-color: var(--danger);
     }
+
     .pin-keypad {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 16px;
       width: 100%;
+      margin-bottom: 18px;
     }
+
     .key-btn {
-      width: 68px;
-      height: 68px;
+      width: 72px;
+      height: 72px;
       border-radius: 50%;
       border: 1px solid var(--card-border);
       background: var(--card-bg);
       color: var(--text-main);
-      font-size: 22px;
-      font-weight: 700;
+      font-size: 24px;
+      font-weight: 800;
       display: flex;
       align-items: center;
       justify-content: center;
       margin: 0 auto;
       cursor: pointer;
-      user-select: none;
       box-shadow: var(--shadow);
-      transition: transform 0.1s, background-color 0.15s;
+      outline: none;
+      -webkit-appearance: none;
     }
+
     .key-btn:active {
-      transform: scale(0.92);
       background: var(--primary-light);
+      transform: scale(0.92);
     }
-    .key-action {
-      font-size: 13px;
-      font-weight: 800;
+
+    .key-btn.action-btn {
+      font-size: 18px;
       color: var(--text-muted);
+    }
+
+    .reset-pin-btn {
+      background: none;
+      border: none;
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 8px 14px;
+      border-radius: 8px;
     }
 
     /* Header */
@@ -223,20 +249,8 @@
       justify-content: center;
       cursor: pointer;
     }
-    .avatar-btn {
-      width: 40px;
-      height: 40px;
-      border-radius: var(--radius-sm);
-      background: linear-gradient(135deg, var(--primary), #4338CA);
-      color: #fff;
-      font-size: 13px;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
 
-    /* Kartu */
+    /* Cards */
     .card {
       background: var(--card-bg);
       border-radius: var(--radius-lg);
@@ -245,7 +259,7 @@
       box-shadow: var(--shadow);
     }
 
-    /* Hero Card (Saldo) */
+    /* Hero Card */
     .hero-card {
       background: linear-gradient(135deg, #4F46E5 0%, #3730A3 100%);
       border-radius: var(--radius-lg);
@@ -285,10 +299,6 @@
       justify-content: center;
       cursor: pointer;
       font-size: 14px;
-      transition: background 0.15s;
-    }
-    .hero-eye-btn:active {
-      background: rgba(255, 255, 255, 0.35);
     }
     .hero-currency {
       font-size: 12px;
@@ -311,7 +321,7 @@
       border: none;
       color: #FFFFFF;
       height: 28px;
-      padding: 0 8px;
+      padding: 0 10px;
       border-radius: 14px;
       display: inline-flex;
       align-items: center;
@@ -319,12 +329,7 @@
       cursor: pointer;
       font-size: 11px;
       font-weight: 700;
-      transition: all 0.15s ease;
       white-space: nowrap;
-    }
-    .hero-copy-btn:active {
-      transform: scale(0.95);
-      background: rgba(255, 255, 255, 0.35);
     }
     .hero-copy-btn.copied {
       background: #10B981;
@@ -384,7 +389,7 @@
       height: 100%;
       background: var(--primary);
       border-radius: 20px;
-      transition: width 0.3s ease, background-color 0.3s ease;
+      transition: width 0.3s ease;
     }
     .budget-meta {
       display: flex;
@@ -443,7 +448,7 @@
       border-color: var(--success);
     }
 
-    /* Form Inputs */
+    /* Inputs */
     .form-group {
       display: flex;
       flex-direction: column;
@@ -460,9 +465,6 @@
       font-weight: 600;
       outline: none;
     }
-    .input-box:focus {
-      border-color: var(--primary);
-    }
     .btn-submit {
       width: 100%;
       padding: 15px;
@@ -476,9 +478,6 @@
       margin-top: 4px;
       box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35);
     }
-    .btn-submit:active {
-      transform: scale(0.98);
-    }
 
     /* Filter */
     .filter-grid {
@@ -488,7 +487,7 @@
       margin-top: 8px;
     }
 
-    /* Daftar Transaksi */
+    /* Daftar Catatan */
     .tx-item {
       background: var(--card-bg);
       border-radius: var(--radius-md);
@@ -514,14 +513,8 @@
       font-weight: 900;
       font-size: 15px;
     }
-    .tx-icon.inc {
-      background: var(--success-light);
-      color: var(--success);
-    }
-    .tx-icon.exp {
-      background: var(--danger-light);
-      color: var(--danger);
-    }
+    .tx-icon.inc { background: var(--success-light); color: var(--success); }
+    .tx-icon.exp { background: var(--danger-light); color: var(--danger); }
     .tx-title {
       font-size: 13px;
       font-weight: 700;
@@ -532,17 +525,9 @@
       font-size: 11px;
       color: var(--text-sub);
     }
-    .tx-right {
-      text-align: right;
-    }
-    .tx-amount {
-      font-size: 14px;
-      font-weight: 800;
-    }
-    .tx-actions {
-      font-size: 11px;
-      margin-top: 3px;
-    }
+    .tx-right { text-align: right; }
+    .tx-amount { font-size: 14px; font-weight: 800; }
+    .tx-actions { font-size: 11px; margin-top: 3px; }
     .tx-actions button {
       background: none;
       border: none;
@@ -576,7 +561,7 @@
 </head>
 <body>
 
-  <!-- Layar PIN Keamanan -->
+  <!-- Layar Kunci PIN Interaktif -->
   <div id="pinLockOverlay">
     <div class="pin-box">
       <div class="pin-logo">KW</div>
@@ -591,19 +576,21 @@
       </div>
 
       <div class="pin-keypad">
-        <button class="key-btn" onclick="pressPin('1')">1</button>
-        <button class="key-btn" onclick="pressPin('2')">2</button>
-        <button class="key-btn" onclick="pressPin('3')">3</button>
-        <button class="key-btn" onclick="pressPin('4')">4</button>
-        <button class="key-btn" onclick="pressPin('5')">5</button>
-        <button class="key-btn" onclick="pressPin('6')">6</button>
-        <button class="key-btn" onclick="pressPin('7')">7</button>
-        <button class="key-btn" onclick="pressPin('8')">8</button>
-        <button class="key-btn" onclick="pressPin('9')">9</button>
-        <button class="key-btn key-action" onclick="lockAppAgain()">🔒</button>
-        <button class="key-btn" onclick="pressPin('0')">0</button>
-        <button class="key-btn key-action" onclick="deletePin()">⌫</button>
+        <button type="button" class="key-btn" data-key="1">1</button>
+        <button type="button" class="key-btn" data-key="2">2</button>
+        <button type="button" class="key-btn" data-key="3">3</button>
+        <button type="button" class="key-btn" data-key="4">4</button>
+        <button type="button" class="key-btn" data-key="5">5</button>
+        <button type="button" class="key-btn" data-key="6">6</button>
+        <button type="button" class="key-btn" data-key="7">7</button>
+        <button type="button" class="key-btn" data-key="8">8</button>
+        <button type="button" class="key-btn" data-key="9">9</button>
+        <button type="button" class="key-btn action-btn" data-key="clear">C</button>
+        <button type="button" class="key-btn" data-key="0">0</button>
+        <button type="button" class="key-btn action-btn" data-key="del">⌫</button>
       </div>
+
+      <button type="button" class="reset-pin-btn" onclick="forceResetPin()">Lupa / Reset PIN?</button>
     </div>
   </div>
 
@@ -618,7 +605,6 @@
       <div class="header-actions">
         <button onclick="toggleDarkMode()" id="themeToggleBtn" class="theme-btn">🌙</button>
         <button onclick="lockAppAgain()" class="theme-btn" title="Kunci Aplikasi">🔒</button>
-        <div class="avatar-btn">KW</div>
       </div>
     </header>
 
@@ -776,58 +762,7 @@
     let isPrivacyMode = localStorage.getItem('kim_wallet_privacy') === 'true';
     let rawCurrentBalance = 0;
 
-    /* LOGIKA SALIN SALDO */
-    function copyBalance() {
-      const textToCopy = HK$ ${rawCurrentBalance.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })};
-      
-      const onSuccess = () => {
-        const btn = document.getElementById('copyBalanceBtn');
-        const icon = document.getElementById('copyIcon');
-        const text = document.getElementById('copyText');
-        
-        btn.classList.add('copied');
-        icon.innerText = '✓';
-        text.innerText = 'Tersalin';
-        
-        setTimeout(() => {
-          btn.classList.remove('copied');
-          icon.innerText = '📋';
-          text.innerText = 'Salin';
-        }, 1500);
-      };
-
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(textToCopy).then(onSuccess).catch(() => fallbackCopy(textToCopy, onSuccess));
-      } else {
-        fallbackCopy(textToCopy, onSuccess);
-      }
-    }
-
-    function fallbackCopy(text, cb) {
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      ta.style.position = 'fixed';
-      ta.style.left = '-9999px';
-      document.body.appendChild(ta);
-      ta.focus();
-      ta.select();
-      try {
-        document.execCommand('copy');
-        cb();
-      } catch (err) {
-        alert('Gagal menyalin: ' + text);
-      }
-      document.body.removeChild(ta);
-    }
-
-    /* LOGIKA MODE PRIVASI */
-    function togglePrivacyMode() {
-      isPrivacyMode = !isPrivacyMode;
-      localStorage.setItem('kim_wallet_privacy', isPrivacyMode);
-      render();
-    }
-
-    /* LOGIKA PIN KEAMANAN */
+    /* LOGIKA PIN & SENTUHAN (TOUCH OPTIMIZED) */
     let currentPinInput = '';
     let pinSetupTemp = '';
     let pinState = 'CHECK'; // 'CHECK', 'CREATE', 'CONFIRM'
@@ -855,21 +790,23 @@
       initSecurity();
     }
 
+    function forceResetPin() {
+      if (confirm('Atur ulang PIN keamanan sekarang?')) {
+        localStorage.removeItem('kim_wallet_pin');
+        initSecurity();
+      }
+    }
+
     function changePinPrompt() {
-      if (confirm('Apakah Anda ingin mengatur ulang PIN keamanan?')) {
-        pinState = 'CREATE';
-        pinSetupTemp = '';
-        currentPinInput = '';
-        document.getElementById('pinPromptTitle').innerText = 'Buat PIN Baru';
-        document.getElementById('pinPromptSubtitle').innerText = 'Tentukan 4 angka keamanan baru';
-        document.getElementById('pinLockOverlay').style.display = 'flex';
-        updatePinDots();
+      if (confirm('Apakah Anda ingin mengganti PIN keamanan?')) {
+        forceResetPin();
       }
     }
 
     function updatePinDots(isError = false) {
       for (let i = 0; i < 4; i++) {
         const dot = document.getElementById(dot${i});
+        if (!dot) continue;
         if (isError) {
           dot.className = 'pin-dot error';
         } else {
@@ -878,21 +815,25 @@
       }
     }
 
-    function pressPin(num) {
-      if (currentPinInput.length < 4) {
-        currentPinInput += num;
+    function pressKey(key) {
+      if (key === 'clear') {
+        currentPinInput = '';
         updatePinDots();
-
+        return;
+      }
+      if (key === 'del') {
+        if (currentPinInput.length > 0) {
+          currentPinInput = currentPinInput.slice(0, -1);
+          updatePinDots();
+        }
+        return;
+      }
+      if (currentPinInput.length < 4) {
+        currentPinInput += key;
+        updatePinDots();
         if (currentPinInput.length === 4) {
           setTimeout(handlePinComplete, 120);
         }
-      }
-    }
-
-    function deletePin() {
-      if (currentPinInput.length > 0) {
-        currentPinInput = currentPinInput.slice(0, -1);
-        updatePinDots();
       }
     }
 
@@ -912,7 +853,7 @@
         currentPinInput = '';
         pinState = 'CONFIRM';
         document.getElementById('pinPromptTitle').innerText = 'Konfirmasi PIN';
-        document.getElementById('pinPromptSubtitle').innerText = 'Masukkan 4 angka yang sama sekali lagi';
+        document.getElementById('pinPromptSubtitle').innerText = 'Ketik 4 angka yang sama sekali lagi';
         updatePinDots();
       } else if (pinState === 'CONFIRM') {
         if (currentPinInput === pinSetupTemp) {
@@ -921,40 +862,97 @@
           currentPinInput = '';
           pinSetupTemp = '';
           pinState = 'CHECK';
-          alert('PIN berhasil disimpan!');
         } else {
           pinState = 'CREATE';
           pinSetupTemp = '';
-          showPinError('PIN konfirmasi tidak sama. Ulangi pembuatan PIN.');
+          showPinError('PIN konfirmasi beda. Ulangi dari awal.');
           document.getElementById('pinPromptTitle').innerText = 'Buat PIN Baru';
-          document.getElementById('pinPromptSubtitle').innerText = 'Tentukan 4 angka keamanan dompet Anda';
         }
       }
     }
 
     function showPinError(msg) {
       updatePinDots(true);
-      document.getElementById('pinPromptSubtitle').innerText = msg;
-      document.getElementById('pinPromptSubtitle').style.color = 'var(--danger)';
+      const sub = document.getElementById('pinPromptSubtitle');
+      sub.innerText = msg;
+      sub.style.color = 'var(--danger)';
       setTimeout(() => {
         currentPinInput = '';
-        document.getElementById('pinPromptSubtitle').style.color = 'var(--text-sub)';
+        sub.style.color = 'var(--text-sub)';
         updatePinDots();
       }, 700);
     }
 
+    // Pasang listener sentuhan kuat (pointerdown) pada setiap tombol keypad
+    document.querySelectorAll('.key-btn').forEach(btn => {
+      btn.addEventListener('pointerdown', (e) => {
+        e.preventDefault();
+        const key = btn.getAttribute('data-key');
+        if (key) pressKey(key);
+      });
+    });
+
+    // Dukungan tombol keyboard fisik laptop
     window.addEventListener('keydown', (e) => {
       const overlay = document.getElementById('pinLockOverlay');
       if (overlay.style.display !== 'none') {
         if (e.key >= '0' && e.key <= '9') {
-          pressPin(e.key);
+          pressKey(e.key);
         } else if (e.key === 'Backspace') {
-          deletePin();
+          pressKey('del');
+        } else if (e.key === 'Escape') {
+          pressKey('clear');
         }
       }
     });
 
-    /* LOGIKA TEMA */
+    /* SALIN SALDO */
+    function copyBalance() {
+      const textToCopy = HK$ ${rawCurrentBalance.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })};
+      const onSuccess = () => {
+        const btn = document.getElementById('copyBalanceBtn');
+        const icon = document.getElementById('copyIcon');
+        const text = document.getElementById('copyText');
+        btn.classList.add('copied');
+        icon.innerText = '✓';
+        text.innerText = 'Tersalin';
+        setTimeout(() => {
+          btn.classList.remove('copied');
+          icon.innerText = '📋';
+          text.innerText = 'Salin';
+        }, 1500);
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(textToCopy).then(onSuccess).catch(() => fallbackCopy(textToCopy, onSuccess));
+      } else {
+        fallbackCopy(textToCopy, onSuccess);
+      }
+    }
+
+    function fallbackCopy(text, cb) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand('copy');
+        cb();
+      } catch (err) {}
+      document.body.removeChild(ta);
+    }
+
+    /* PRIVASI */
+    function togglePrivacyMode() {
+      isPrivacyMode = !isPrivacyMode;
+      localStorage.setItem('kim_wallet_privacy', isPrivacyMode);
+      render();
+    }
+
+    /* TEMA */
     function initTheme() {
       const savedTheme = localStorage.getItem('kim_wallet_theme');
       const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -973,7 +971,7 @@
       document.getElementById('themeToggleBtn').innerText = isDark ? '☀️' : '🌙';
     }
 
-    /* PENGATURAN TRANSAKSI */
+    /* TRANSAKSI */
     function setType(type) {
       currentType = type;
       const bExp = document.getElementById('btnExpense');
@@ -995,8 +993,6 @@
           monthlyBudget = parsed;
           localStorage.setItem('kim_wallet_budget', monthlyBudget);
           render();
-        } else {
-          alert('Nominal tidak valid.');
         }
       }
     }
@@ -1199,14 +1195,14 @@
         progressBar.style.backgroundColor = 'var(--danger)';
         warningBox.className = 'warning-banner alert-danger';
         warningEmoji.innerText = '🚨';
-        warningMsg.innerText = 'Pengeluaran melebihi batas anggaran!';
+        warningMsg.innerText = 'Pengeluaran melebihi batas!';
       } else if (percent >= 80) {
         remainingLabel.innerText = isPrivacyMode ? 'Sisa: HK$ •••' : Sisa: HK$ ${remaining.toLocaleString()};
         remainingLabel.style.color = 'var(--warning)';
         progressBar.style.backgroundColor = 'var(--warning)';
         warningBox.className = 'warning-banner alert-warning';
         warningEmoji.innerText = '⚠️';
-        warningMsg.innerText = 'Pengeluaran sudah mencapai batas 80%!';
+        warningMsg.innerText = 'Pengeluaran mendekati limit 80%!';
       } else {
         remainingLabel.innerText = isPrivacyMode ? 'Sisa: HK$ •••' : Sisa: HK$ ${remaining.toLocaleString()};
         remainingLabel.style.color = 'var(--success)';
@@ -1270,7 +1266,6 @@
 
       rawCurrentBalance = income - expense;
       
-      // Update Hero Card & Icon Mode Privasi
       document.getElementById('privacyToggleBtn').innerText = isPrivacyMode ? '🙈' : '👁️';
       document.getElementById('totalBalance').innerText = isPrivacyMode 
         ? 'HK$ ••••••' 
