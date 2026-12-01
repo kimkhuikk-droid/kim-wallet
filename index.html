@@ -5,24 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>KIM.WALLET</title>
 
+  <!-- Pengaturan Layar Penuh iOS Standalone -->
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="KIM.WALLET" />
-  <meta name="theme-color" content="#4F46E5" />
+  <meta name="theme-color" content="#070B14" />
 
+  <!-- Ikon Vektor Resmi KIM.WALLET -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236366F1'/%3E%3Cstop offset='100%25' stop-color='%233730A3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='128' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='central' fill='%23FFFFFF' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='900' font-size='150' letter-spacing='-4'%3EKIM%3C/text%3E%3Ctext x='50%25' y='74%25' text-anchor='middle' dominant-baseline='central' fill='%23A5B4FC' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='700' font-size='42' letter-spacing='10'%3EWALLET%3C/text%3E%3C/svg%3E" />
   <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236366F1'/%3E%3Cstop offset='100%25' stop-color='%233730A3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='128' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='central' fill='%23FFFFFF' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='900' font-size='150' letter-spacing='-4'%3EKIM%3C/text%3E%3Ctext x='50%25' y='74%25' text-anchor='middle' dominant-baseline='central' fill='%23A5B4FC' font-family='-apple-system, BlinkMacSystemFont, Arial, sans-serif' font-weight='700' font-size='42' letter-spacing='10'%3EWALLET%3C/text%3E%3C/svg%3E" />
 
   <style>
     :root {
-      --bg: #F4F6F9;
+      --bg: #F4F6FB;
       --card-bg: #FFFFFF;
-      --card-border: #E5E9F0;
-      --text-main: #0F172A;
-      --text-muted: #64748B;
-      --text-sub: #94A3B8;
-      --input-bg: #F8FAFC;
-      --input-border: #E2E8F0;
+      --card-border: #E8EDF5;
+      --text-main: #0B132B;
+      --text-muted: #5C6E8C;
+      --text-sub: #8E9DB5;
+      --input-bg: #F8FAFD;
+      --input-border: #DDE4F0;
       --primary: #4F46E5;
       --primary-hover: #4338CA;
       --primary-light: #EEF2FF;
@@ -31,96 +33,233 @@
       --danger: #EF4444;
       --danger-light: #FEF2F2;
       --warning: #F59E0B;
-      --radius-xl: 24px;
-      --radius-lg: 18px;
-      --radius-md: 14px;
-      --radius-sm: 10px;
-      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
-      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+      --radius-xl: 30px;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --shadow-soft: 0 10px 30px -5px rgba(20, 30, 60, 0.06);
     }
 
     html.dark {
-      --bg: #0B0F19;
-      --card-bg: #151D2F;
-      --card-border: #222F46;
+      --bg: #070B14;
+      --card-bg: #121927;
+      --card-border: #1E293B;
       --text-main: #F8FAFC;
       --text-muted: #94A3B8;
       --text-sub: #64748B;
-      --input-bg: #0B0F19;
-      --input-border: #243047;
-      --primary-light: rgba(79, 70, 229, 0.2);
-      --success-light: rgba(16, 185, 129, 0.15);
-      --danger-light: rgba(239, 68, 68, 0.15);
-      --shadow-sm: none;
-      --shadow-md: none;
+      --input-bg: #0B101C;
+      --input-border: #233047;
+      --primary-light: rgba(79, 70, 229, 0.22);
+      --success-light: rgba(16, 185, 129, 0.18);
+      --danger-light: rgba(239, 68, 68, 0.18);
+      --shadow-soft: none;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, sans-serif;
       -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
     }
 
     body {
       background-color: var(--bg);
       color: var(--text-main);
-      padding: env(safe-area-inset-top, 20px) 16px calc(env(safe-area-inset-bottom, 20px) + 90px) 16px;
+      padding-top: calc(env(safe-area-inset-top, 59px) + 16px);
+      padding-bottom: calc(env(safe-area-inset-bottom, 34px) + 36px);
+      padding-left: 18px;
+      padding-right: 18px;
       display: flex;
       justify-content: center;
       min-height: 100vh;
-      transition: background-color 0.2s ease;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      -webkit-font-smoothing: antialiased;
     }
 
     .app-container {
       width: 100%;
-      max-width: 420px;
+      max-width: 440px;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 18px;
     }
 
-    header {
+    /* Layar Kunci PIN (6 Digit) */
+    #lockOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background: var(--bg);
       display: flex;
-      justify-content: space-between;
+      flex-direction: column;
       align-items: center;
-      padding: 6px 4px 2px 4px;
+      justify-content: center;
+      padding: calc(env(safe-area-inset-top, 59px) + 16px) 24px calc(env(safe-area-inset-bottom, 34px) + 16px) 24px;
+      backdrop-filter: blur(20px);
     }
-    .brand-subtitle {
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      color: var(--primary);
+    .lock-box {
+      width: 100%;
+      max-width: 330px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
     }
-    .brand-title {
+    .lock-icon-badge {
+      width: 68px;
+      height: 68px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #6366F1 0%, #312E81 100%);
+      color: #FFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       font-size: 26px;
       font-weight: 900;
-      letter-spacing: -0.6px;
-      color: var(--text-main);
+      margin-bottom: 18px;
+      box-shadow: 0 12px 30px -4px rgba(99, 102, 241, 0.45);
     }
-    .theme-toggle-btn {
-      width: 40px;
-      height: 40px;
+    .lock-title {
+      font-size: 22px;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+    .lock-subtitle {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 26px;
+      min-height: 20px;
+    }
+    .pin-dots {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 30px;
+      justify-content: center;
+    }
+    .pin-dot {
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      border: 2px solid var(--text-sub);
+      background: transparent;
+      transition: all 0.15s ease;
+    }
+    .pin-dot.filled {
+      background: var(--primary);
+      border-color: var(--primary);
+      transform: scale(1.2);
+    }
+    .pin-dot.error {
+      background: var(--danger);
+      border-color: var(--danger);
+      animation: shake 0.3s ease;
+    }
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-6px); }
+      75% { transform: translateX(6px); }
+    }
+    .pin-keypad {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      width: 100%;
+      margin-bottom: 18px;
+    }
+    .pin-key {
+      width: 72px;
+      height: 72px;
       border-radius: 50%;
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       color: var(--text-main);
-      font-size: 17px;
+      font-size: 26px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+      cursor: pointer;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.1s, background-color 0.15s;
+    }
+    .pin-key:active {
+      transform: scale(0.92);
+      background: var(--primary-light);
+    }
+    .pin-key.key-action {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+    .lock-footer-btn {
+      background: none;
+      border: none;
+      color: var(--primary);
+      font-size: 12.5px;
+      font-weight: 750;
+      cursor: pointer;
+      padding: 8px 16px;
+      border-radius: 8px;
+    }
+
+    /* Top Bar Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 4px 2px 2px 2px;
+    }
+    .brand-meta {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--primary);
+    }
+    .brand-title {
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: -0.8px;
+      color: var(--text-main);
+      line-height: 1.15;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .icon-header-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      color: var(--text-main);
+      font-size: 18px;
       display: flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
-      box-shadow: var(--shadow-sm);
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.12s ease;
+    }
+    .icon-header-btn:active {
+      transform: scale(0.92);
     }
 
+    /* Hero Card (Saldo) */
     .hero-card {
-      background: linear-gradient(135deg, #4338CA 0%, #312E81 100%);
+      background: linear-gradient(145deg, #4F46E5 0%, #312E81 100%);
       border-radius: var(--radius-xl);
-      padding: 22px;
+      padding: 24px 22px;
       color: #FFFFFF;
-      box-shadow: 0 16px 32px -8px rgba(67, 56, 202, 0.45);
+      box-shadow: 0 20px 40px -10px rgba(67, 56, 202, 0.45);
       position: relative;
       overflow: hidden;
     }
@@ -129,148 +268,168 @@
       position: absolute;
       top: -30px;
       right: -30px;
-      width: 130px;
-      height: 130px;
+      width: 150px;
+      height: 150px;
       background: radial-gradient(circle, rgba(255,255,255,0.18) 0%, transparent 70%);
       border-radius: 50%;
+      pointer-events: none;
     }
     .hero-top-row {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
     .hero-label {
-      font-size: 11px;
+      font-size: 11.5px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.8px;
       background: rgba(255, 255, 255, 0.2);
-      padding: 5px 12px;
+      padding: 6px 14px;
       border-radius: 20px;
+      backdrop-filter: blur(8px);
     }
-    .hero-tools {
+    .hero-actions {
       display: flex;
       align-items: center;
       gap: 8px;
     }
-    .btn-circle-tool {
-      background: rgba(255, 255, 255, 0.2);
+    .btn-eye-tool {
+      background: rgba(255, 255, 255, 0.22);
       border: none;
       color: #FFFFFF;
-      width: 32px;
-      height: 32px;
+      width: 38px;
+      height: 38px;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 14px;
+      font-size: 18px;
       cursor: pointer;
+      backdrop-filter: blur(8px);
+      transition: transform 0.1s, background-color 0.2s;
     }
+    .btn-eye-tool:active { transform: scale(0.9); }
     .hero-balance-row {
       display: flex;
-      align-items: baseline;
+      align-items: center;
       justify-content: space-between;
-      margin-bottom: 18px;
+      margin-bottom: 22px;
+      gap: 12px;
     }
     .hero-balance {
-      font-size: 34px;
+      font-size: 38px;
       font-weight: 900;
-      letter-spacing: -1px;
+      letter-spacing: -1.2px;
       line-height: 1.1;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .btn-copy-chip {
-      background: rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.22);
       border: none;
       color: #FFFFFF;
-      padding: 6px 13px;
+      padding: 8px 14px;
       border-radius: 20px;
-      font-size: 11.5px;
-      font-weight: 700;
+      font-size: 12px;
+      font-weight: 800;
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      gap: 6px;
       cursor: pointer;
+      white-space: nowrap;
+      backdrop-filter: blur(8px);
+      transition: background-color 0.2s, transform 0.1s;
     }
+    .btn-copy-chip:active { transform: scale(0.94); }
     .btn-copy-chip.copied {
       background: #10B981;
     }
     .hero-stats-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      padding-top: 14px;
+      gap: 14px;
+      padding-top: 16px;
       border-top: 1px solid rgba(255, 255, 255, 0.16);
     }
     .stat-block span {
       display: block;
       font-size: 11px;
-      color: rgba(255, 255, 255, 0.7);
-      margin-bottom: 2px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.72);
+      margin-bottom: 3px;
     }
     .stat-block strong {
-      font-size: 16px;
+      font-size: 17px;
       font-weight: 800;
+      letter-spacing: -0.3px;
     }
     .income-val { color: #86EFAC; }
     .expense-val { color: #FDA4AF; }
 
+    /* Kartu Global */
     .card {
       background: var(--card-bg);
       border-radius: var(--radius-lg);
       border: 1px solid var(--card-border);
-      padding: 18px;
-      box-shadow: var(--shadow-sm);
+      padding: 20px;
+      box-shadow: var(--shadow-soft);
     }
     .card-title-row {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
     .card-title {
-      font-size: 15px;
+      font-size: 16px;
       font-weight: 800;
+      letter-spacing: -0.3px;
       color: var(--text-main);
     }
-    .btn-action-text {
+    .btn-pill-action {
       background: var(--primary-light);
       color: var(--primary);
       border: none;
-      padding: 6px 12px;
+      padding: 7px 14px;
       border-radius: var(--radius-sm);
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 800;
       cursor: pointer;
+      transition: transform 0.1s;
     }
+    .btn-pill-action:active { transform: scale(0.94); }
 
+    /* Anggaran Bulanan */
     .progress-track {
       width: 100%;
-      height: 9px;
+      height: 10px;
       background: var(--input-border);
       border-radius: 20px;
       overflow: hidden;
-      margin: 10px 0 8px 0;
+      margin: 12px 0 10px 0;
     }
     .progress-fill {
       height: 100%;
       background: var(--primary);
       border-radius: 20px;
-      transition: width 0.4s ease;
+      transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     }
     .budget-info-row {
       display: flex;
       justify-content: space-between;
-      font-size: 11.5px;
-      font-weight: 600;
+      font-size: 12px;
+      font-weight: 700;
       color: var(--text-muted);
     }
     .alert-chip {
-      margin-top: 12px;
-      padding: 10px 14px;
+      margin-top: 14px;
+      padding: 11px 14px;
       border-radius: var(--radius-sm);
-      font-size: 11.5px;
-      font-weight: 700;
+      font-size: 12px;
+      font-weight: 800;
       display: none;
       align-items: center;
       gap: 8px;
@@ -286,26 +445,27 @@
       display: flex;
     }
 
+    /* Statistik Kategori */
     .category-bars {
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 12px;
       margin-top: 4px;
     }
     .cat-bar-item {
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 5px;
     }
     .cat-bar-head {
       display: flex;
       justify-content: space-between;
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 700;
     }
     .cat-bar-track {
       width: 100%;
-      height: 6px;
+      height: 7px;
       background: var(--input-bg);
       border-radius: 10px;
       overflow: hidden;
@@ -315,23 +475,24 @@
       border-radius: 10px;
     }
 
+    /* Form Transaksi */
     .type-switcher {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 8px;
-      margin-bottom: 12px;
+      gap: 10px;
+      margin-bottom: 14px;
     }
     .btn-type {
-      padding: 12px;
+      padding: 13px;
       border-radius: var(--radius-md);
-      font-size: 13px;
+      font-size: 14px;
       font-weight: 800;
       border: 2px solid var(--card-border);
       background: var(--card-bg);
       color: var(--text-muted);
       cursor: pointer;
       text-align: center;
-      transition: all 0.2s;
+      transition: all 0.2s ease;
     }
     .btn-type.active-expense {
       background: var(--danger-light);
@@ -347,44 +508,48 @@
     .form-inputs {
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 11px;
     }
     .styled-input {
       width: 100%;
-      padding: 13px 15px;
+      padding: 15px 16px;
       border-radius: var(--radius-md);
       background: var(--input-bg);
       border: 1.5px solid var(--input-border);
       color: var(--text-main);
-      font-size: 14.5px;
+      font-size: 15px;
       font-weight: 600;
       outline: none;
+      transition: border-color 0.2s;
     }
     .styled-input:focus {
       border-color: var(--primary);
     }
     .btn-save-tx {
       width: 100%;
-      padding: 15px;
+      padding: 16px;
       border-radius: var(--radius-md);
       background: var(--primary);
       color: #FFFFFF;
-      font-size: 14.5px;
+      font-size: 15px;
       font-weight: 900;
       border: none;
       cursor: pointer;
       margin-top: 4px;
-      box-shadow: 0 6px 18px -2px rgba(79, 70, 229, 0.4);
+      box-shadow: 0 8px 20px -3px rgba(79, 70, 229, 0.45);
+      transition: transform 0.1s, background-color 0.15s;
     }
     .btn-save-tx:active {
       transform: scale(0.98);
+      background: var(--primary-hover);
     }
 
+    /* Filter & Riwayat */
     .filter-wrap {
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      margin-bottom: 10px;
+      gap: 9px;
+      margin-bottom: 12px;
     }
     .filter-grid {
       display: grid;
@@ -395,71 +560,67 @@
       background: var(--card-bg);
       border-radius: var(--radius-md);
       border: 1px solid var(--card-border);
-      padding: 13px 15px;
+      padding: 15px 16px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 8px;
-      box-shadow: var(--shadow-sm);
+      margin-bottom: 9px;
+      box-shadow: var(--shadow-soft);
     }
     .tx-left {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 14px;
     }
     .tx-badge-icon {
-      width: 40px;
-      height: 40px;
+      width: 44px;
+      height: 44px;
       border-radius: var(--radius-sm);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 17px;
+      font-size: 18px;
       font-weight: 900;
     }
     .tx-badge-icon.inc { background: var(--success-light); color: var(--success); }
     .tx-badge-icon.exp { background: var(--danger-light); color: var(--danger); }
     .tx-title {
-      font-size: 13.5px;
+      font-size: 14px;
       font-weight: 800;
       color: var(--text-main);
     }
     .tx-meta {
-      font-size: 11px;
+      font-size: 11.5px;
       color: var(--text-sub);
       margin-top: 2px;
     }
-    .tx-right {
-      text-align: right;
-    }
-    .tx-amount {
-      font-size: 14.5px;
-      font-weight: 900;
-    }
+    .tx-right { text-align: right; }
+    .tx-amount { font-size: 15px; font-weight: 900; }
     .tx-btn-group {
-      font-size: 11px;
-      margin-top: 3px;
+      font-size: 11.5px;
+      margin-top: 4px;
     }
     .tx-btn-group button {
       background: none;
       border: none;
-      font-size: 11px;
+      font-size: 11.5px;
       font-weight: 700;
       cursor: pointer;
     }
     .btn-edit { color: var(--primary); }
-    .btn-del { color: var(--text-sub); margin-left: 8px; }
+    .btn-del { color: var(--text-sub); margin-left: 10px; }
 
+    /* Tombol Cadangan */
     .backup-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
-      margin-top: 10px;
+      margin-top: 12px;
     }
     .btn-backup {
-      padding: 12px;
+      padding: 14px;
       border-radius: var(--radius-md);
-      font-size: 12.5px;
+      font-size: 13px;
       font-weight: 800;
       text-align: center;
       cursor: pointer;
@@ -467,55 +628,60 @@
       background: var(--input-bg);
       color: var(--text-main);
       display: block;
+      transition: transform 0.1s;
     }
+    .btn-backup:active { transform: scale(0.97); }
 
+    /* Modal Budget */
     .modal-overlay {
       position: fixed;
       inset: 0;
-      background: rgba(15, 23, 42, 0.6);
-      backdrop-filter: blur(4px);
+      background: rgba(7, 11, 20, 0.65);
+      backdrop-filter: blur(8px);
       display: none;
       align-items: center;
       justify-content: center;
       z-index: 999;
-      padding: 20px;
+      padding: 24px;
     }
     .modal-box {
       width: 100%;
-      max-width: 340px;
+      max-width: 360px;
       background: var(--card-bg);
-      border-radius: var(--radius-lg);
-      padding: 22px;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+      border-radius: var(--radius-xl);
+      padding: 24px;
+      box-shadow: 0 24px 50px rgba(0,0,0,0.3);
+      border: 1px solid var(--card-border);
     }
     .modal-title {
-      font-size: 16px;
+      font-size: 18px;
       font-weight: 900;
+      letter-spacing: -0.4px;
       margin-bottom: 6px;
     }
     .modal-desc {
-      font-size: 12px;
+      font-size: 12.5px;
       color: var(--text-muted);
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
     .modal-actions {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
-      margin-top: 14px;
+      margin-top: 16px;
     }
     .btn-modal-cancel {
-      padding: 11px;
+      padding: 13px;
       border-radius: var(--radius-md);
-      border: 1px solid var(--input-border);
+      border: 1.5px solid var(--input-border);
       background: transparent;
       font-size: 13px;
-      font-weight: 700;
+      font-weight: 800;
       color: var(--text-main);
       cursor: pointer;
     }
     .btn-modal-save {
-      padding: 11px;
+      padding: 13px;
       border-radius: var(--radius-md);
       border: none;
       background: var(--primary);
@@ -528,22 +694,62 @@
 </head>
 <body>
 
+  <!-- Layar Kunci PIN (6 Titik Digit) -->
+  <div id="lockOverlay">
+    <div class="lock-box">
+      <div class="lock-icon-badge">KW</div>
+      <h2 id="lockTitle" class="lock-title">Masukkan PIN</h2>
+      <p id="lockSubtitle" class="lock-subtitle">Buka kunci dompet KIM.WALLET</p>
+
+      <div class="pin-dots">
+        <span class="pin-dot" id="dot0"></span>
+        <span class="pin-dot" id="dot1"></span>
+        <span class="pin-dot" id="dot2"></span>
+        <span class="pin-dot" id="dot3"></span>
+        <span class="pin-dot" id="dot4"></span>
+        <span class="pin-dot" id="dot5"></span>
+      </div>
+
+      <div class="pin-keypad">
+        <button type="button" class="pin-key" onclick="pressPin('1')">1</button>
+        <button type="button" class="pin-key" onclick="pressPin('2')">2</button>
+        <button type="button" class="pin-key" onclick="pressPin('3')">3</button>
+        <button type="button" class="pin-key" onclick="pressPin('4')">4</button>
+        <button type="button" class="pin-key" onclick="pressPin('5')">5</button>
+        <button type="button" class="pin-key" onclick="pressPin('6')">6</button>
+        <button type="button" class="pin-key" onclick="pressPin('7')">7</button>
+        <button type="button" class="pin-key" onclick="pressPin('8')">8</button>
+        <button type="button" class="pin-key" onclick="pressPin('9')">9</button>
+        <button type="button" class="pin-key key-action" onclick="clearPinInput()">C</button>
+        <button type="button" class="pin-key" onclick="pressPin('0')">0</button>
+        <button type="button" class="pin-key key-action" onclick="deletePinDigit()">⌫</button>
+      </div>
+
+      <button type="button" class="lock-footer-btn" onclick="resetPinFlow()">Atur Ulang / Lupa PIN?</button>
+    </div>
+  </div>
+
   <div class="app-container">
     
+    <!-- Top Header -->
     <header>
       <div>
-        <span class="brand-subtitle">Dompet Finansial</span>
+        <span class="brand-meta">Financial OS</span>
         <h1 class="brand-title">KIM.WALLET</h1>
       </div>
-      <button type="button" onclick="toggleDarkMode()" id="themeToggleBtn" class="theme-toggle-btn">🌙</button>
+      <div class="header-actions">
+        <button type="button" onclick="lockAppNow()" class="icon-header-btn" title="Kunci Aplikasi">🔒</button>
+        <button type="button" onclick="toggleDarkMode()" id="themeToggleBtn" class="icon-header-btn">🌙</button>
+      </div>
     </header>
 
+    <!-- Kartu Saldo Utama -->
     <div class="hero-card">
       <div class="hero-top-row">
         <span class="hero-label">Total Saldo Bersih</span>
-        <div class="hero-tools">
-          <button type="button" onclick="togglePrivacyMode()" id="privacyToggleBtn" class="btn-circle-tool" title="Intip Saldo">👁️</button>
-          <span style="font-size: 11.5px; font-weight: 800; opacity: 0.9;">HKD</span>
+        <div class="hero-actions">
+          <button type="button" onclick="togglePrivacyMode()" id="privacyToggleBtn" class="btn-eye-tool" title="Sembunyikan / Tampilkan Nominal">👁️</button>
+          <span style="font-size: 12px; font-weight: 900; opacity: 0.95;">HKD</span>
         </div>
       </div>
 
@@ -567,13 +773,14 @@
       </div>
     </div>
 
+    <!-- Limit Anggaran Bulanan -->
     <div class="card">
       <div class="card-title-row">
         <div>
           <span style="font-size: 11px; font-weight: 800; color: var(--text-sub); text-transform: uppercase;">Anggaran Bulan Ini</span>
           <h2 class="card-title" id="budgetRemainingLabel" style="margin-top: 2px;">Sisa: HK$ 0</h2>
         </div>
-        <button type="button" onclick="openBudgetModal()" class="btn-action-text">Atur Limit</button>
+        <button type="button" onclick="openBudgetModal()" class="btn-pill-action">Atur Limit</button>
       </div>
 
       <div class="progress-track">
@@ -591,14 +798,16 @@
       </div>
     </div>
 
+    <!-- Statistik Kategori Bulan Ini -->
     <div class="card">
       <div class="card-title-row">
         <h2 class="card-title">Statistik Pengeluaran</h2>
-        <span style="font-size: 11px; font-weight: 700; color: var(--text-muted);" id="statMonthBadge">Bulan Ini</span>
+        <span style="font-size: 11.5px; font-weight: 800; color: var(--text-muted);" id="statMonthBadge">Bulan Ini</span>
       </div>
       <div id="categoryBarsWrap" class="category-bars"></div>
     </div>
 
+    <!-- Catat Transaksi -->
     <div class="card" id="txFormSection">
       <div class="card-title-row">
         <h2 class="card-title" id="formTitle">Catat Transaksi</h2>
@@ -614,8 +823,8 @@
         <input id="amountInput" type="number" step="any" placeholder="Nominal (HK$)" class="styled-input" required inputmode="decimal" />
 
         <select id="categorySelect" class="styled-input">
-          <option value="🍜 Makan & Kafe">🍜 Makan / Cha Chaan Teng</option>
-          <option value="🚇 MTR & Transport">🚇 MTR / Octopus</option>
+          <option value="🍜 Makan & Kafe">🍜 Makan & Kafe</option>
+          <option value="🚇 MTR & Transport">🚇 MTR & Transport</option>
           <option value="🛍️ Belanja">🛍️ Belanja & Kebutuhan</option>
           <option value="🏠 Sewa & Utilitas">🏠 Sewa & Tagihan</option>
           <option value="💰 Tabungan">💰 Tabungan & Simpanan</option>
@@ -631,26 +840,27 @@
       </form>
     </div>
 
+    <!-- Riwayat Transaksi -->
     <div>
       <div class="card-title-row" style="padding: 0 4px; margin-bottom: 10px;">
         <h2 class="card-title">Riwayat Catatan</h2>
-        <div style="font-size: 11.5px;">
+        <div style="font-size: 12px;">
           <button type="button" onclick="exportToCSV()" style="background: none; border: none; color: var(--primary); font-weight: 800; cursor: pointer;">📥 Unduh CSV</button>
           <span style="color: var(--text-sub); margin: 0 4px;">•</span>
           <button type="button" onclick="clearAllData()" style="background: none; border: none; color: var(--danger); font-weight: 800; cursor: pointer;">Hapus Semua</button>
         </div>
       </div>
 
-      <div class="card" style="padding: 12px; margin-bottom: 12px;">
+      <div class="card" style="padding: 14px; margin-bottom: 12px;">
         <div class="filter-wrap">
-          <input id="searchKeyword" type="text" oninput="render()" placeholder="🔍 Cari transaksi atau catatan..." class="styled-input" style="padding: 11px 14px; font-size: 13px;" />
+          <input id="searchKeyword" type="text" oninput="render()" placeholder="🔍 Cari transaksi atau catatan..." class="styled-input" style="padding: 12px 14px; font-size: 13.5px;" />
           <div class="filter-grid">
-            <select id="filterMonth" onchange="render()" class="styled-input" style="padding: 10px; font-size: 12px;">
+            <select id="filterMonth" onchange="render()" class="styled-input" style="padding: 11px; font-size: 12.5px;">
               <option value="all">Semua Waktu</option>
               <option value="this_month" selected>Bulan Ini</option>
               <option value="last_month">Bulan Lalu</option>
             </select>
-            <select id="filterCategory" onchange="render()" class="styled-input" style="padding: 10px; font-size: 12px;">
+            <select id="filterCategory" onchange="render()" class="styled-input" style="padding: 11px; font-size: 12.5px;">
               <option value="all">Semua Kategori</option>
               <option value="🍜 Makan & Kafe">🍜 Makan & Kafe</option>
               <option value="🚇 MTR & Transport">🚇 MTR & Transport</option>
@@ -669,9 +879,10 @@
       <div id="txList"></div>
     </div>
 
+    <!-- Cadangan & Pemulihan -->
     <div class="card">
-      <h2 class="card-title" style="font-size: 14px;">Cadangan & Pemulihan (JSON)</h2>
-      <p style="font-size: 11.5px; color: var(--text-muted); margin-top: 2px;">Simpan salinan cadangan atau pulihkan ke HP baru.</p>
+      <h2 class="card-title" style="font-size: 15px;">Cadangan & Pemulihan (JSON)</h2>
+      <p style="font-size: 12px; color: var(--text-muted); margin-top: 2px;">Simpan salinan data lengkap atau pulihkan ke HP baru tanpa internet.</p>
 
       <div class="backup-grid">
         <button type="button" onclick="backupJSON()" class="btn-backup">💾 Unduh Backup</button>
@@ -684,6 +895,7 @@
 
   </div>
 
+  <!-- Modal Atur Limit Anggaran -->
   <div id="budgetModal" class="modal-overlay">
     <div class="modal-box">
       <h3 class="modal-title">Batas Anggaran Bulanan</h3>
@@ -697,8 +909,6 @@
   </div>
 
   <script>
-    localStorage.removeItem('kim_wallet_pin');
-
     var currentType = 'expense';
     var editingTxId = null;
     var transactions = JSON.parse(localStorage.getItem('kim_wallet_tx')) || [];
@@ -717,6 +927,129 @@
       '💼 Gaji': '#10B981',
       '✨ Lainnya': '#94A3B8'
     };
+
+    /* SISTEM KEAMANAN PIN 6 DIGIT */
+    var enteredPin = '';
+    var tempNewPin = '';
+    var lockState = 'ENTER'; // 'ENTER', 'CREATE', 'CONFIRM'
+
+    function initLockScreen() {
+      var savedPin = localStorage.getItem('kim_wallet_pin');
+      var overlay = document.getElementById('lockOverlay');
+      enteredPin = '';
+
+      // Jika PIN lama bukan 6 angka, wajib buat 6 angka baru
+      if (!savedPin || savedPin.length !== 6) {
+        lockState = 'CREATE';
+        document.getElementById('lockTitle').innerText = 'Buat PIN 6 Angka';
+        document.getElementById('lockSubtitle').innerText = 'Tentukan 6 digit angka keamanan dompet Anda';
+      } else {
+        lockState = 'ENTER';
+        document.getElementById('lockTitle').innerText = 'Masukkan PIN';
+        document.getElementById('lockSubtitle').innerText = 'Ketik 6 angka sandi KIM.WALLET';
+      }
+      overlay.style.display = 'flex';
+      renderPinDots();
+    }
+
+    function lockAppNow() {
+      enteredPin = '';
+      initLockScreen();
+    }
+
+    function resetPinFlow() {
+      if (confirm('Atur ulang PIN keamanan sekarang? Anda akan dipandu membuat PIN 6 angka baru.')) {
+        localStorage.removeItem('kim_wallet_pin');
+        initLockScreen();
+      }
+    }
+
+    function renderPinDots(isErr) {
+      for (var i = 0; i < 6; i++) {
+        var dot = document.getElementById('dot' + i);
+        if (!dot) continue;
+        if (isErr) {
+          dot.className = 'pin-dot error';
+        } else {
+          dot.className = (i < enteredPin.length) ? 'pin-dot filled' : 'pin-dot';
+        }
+      }
+    }
+
+    function pressPin(digit) {
+      if (enteredPin.length < 6) {
+        enteredPin += digit;
+        renderPinDots();
+        if (enteredPin.length === 6) {
+          setTimeout(handlePinEntered, 140);
+        }
+      }
+    }
+
+    function deletePinDigit() {
+      if (enteredPin.length > 0) {
+        enteredPin = enteredPin.slice(0, -1);
+        renderPinDots();
+      }
+    }
+
+    function clearPinInput() {
+      enteredPin = '';
+      renderPinDots();
+    }
+
+    function handlePinEntered() {
+      var savedPin = localStorage.getItem('kim_wallet_pin');
+
+      if (lockState === 'ENTER') {
+        if (enteredPin === savedPin) {
+          document.getElementById('lockOverlay').style.display = 'none';
+          enteredPin = '';
+          renderPinDots();
+        } else {
+          showPinError('PIN salah, silakan coba lagi');
+        }
+      } else if (lockState === 'CREATE') {
+        tempNewPin = enteredPin;
+        enteredPin = '';
+        lockState = 'CONFIRM';
+        document.getElementById('lockTitle').innerText = 'Konfirmasi PIN';
+        document.getElementById('lockSubtitle').innerText = 'Ketik 6 angka yang sama sekali lagi';
+        renderPinDots();
+      } else if (lockState === 'CONFIRM') {
+        if (enteredPin === tempNewPin) {
+          localStorage.setItem('kim_wallet_pin', enteredPin);
+          document.getElementById('lockOverlay').style.display = 'none';
+          enteredPin = '';
+          tempNewPin = '';
+          lockState = 'ENTER';
+        } else {
+          lockState = 'CREATE';
+          tempNewPin = '';
+          showPinError('PIN konfirmasi tidak sama. Ulangi dari awal.');
+          document.getElementById('lockTitle').innerText = 'Buat PIN 6 Angka';
+        }
+      }
+    }
+
+    function showPinError(msg) {
+      renderPinDots(true);
+      var sub = document.getElementById('lockSubtitle');
+      sub.innerText = msg;
+      sub.style.color = 'var(--danger)';
+      setTimeout(function() {
+        enteredPin = '';
+        sub.style.color = 'var(--text-muted)';
+        renderPinDots();
+      }, 700);
+    }
+
+    /* TOMBOL PRIVASI (MATA) */
+    function togglePrivacyMode() {
+      isPrivacyMode = !isPrivacyMode;
+      localStorage.setItem('kim_wallet_privacy', isPrivacyMode);
+      render();
+    }
 
     function setType(type) {
       currentType = type;
@@ -833,12 +1166,6 @@
         cb();
       } catch (err) {}
       document.body.removeChild(ta);
-    }
-
-    function togglePrivacyMode() {
-      isPrivacyMode = !isPrivacyMode;
-      localStorage.setItem('kim_wallet_privacy', isPrivacyMode);
-      render();
     }
 
     function initTheme() {
@@ -1042,7 +1369,7 @@
 
       var keys = Object.keys(catTotals);
       if (keys.length === 0 || totalExpenseThisMonth === 0) {
-        wrap.innerHTML = '<div style="font-size: 12px; color: var(--text-sub); text-align: center; padding: 12px;">Belum ada pengeluaran bulan ini.</div>';
+        wrap.innerHTML = '<div style="font-size: 12.5px; color: var(--text-sub); text-align: center; padding: 14px;">Belum ada pengeluaran bulan ini.</div>';
         return;
       }
 
@@ -1091,7 +1418,7 @@
       listEl.innerHTML = '';
 
       if (filtered.length === 0) {
-        listEl.innerHTML = '<div class="card" style="text-align: center; color: var(--text-sub); font-size: 12px; padding: 30px;">Belum ada catatan transaksi.</div>';
+        listEl.innerHTML = '<div class="card" style="text-align: center; color: var(--text-sub); font-size: 12.5px; padding: 36px 20px;">Belum ada catatan transaksi tersimpan.</div>';
       } else {
         filtered.forEach(function(t) {
           var isInc = t.type === 'income';
@@ -1140,6 +1467,7 @@
     }
 
     initTheme();
+    initLockScreen();
     render();
   </script>
 </body>
